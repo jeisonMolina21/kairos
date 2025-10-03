@@ -1,0 +1,790 @@
+[
+  {
+    "id": 1,
+    "nombre": "MARISOL ANGULO",
+    "correo": "direccion.registroycontrol@unihorizonte.edu.co",
+    "cargo": "DIRECTORA",
+    "area": "ADMISIONES, REGISTRO Y CONTROL",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+    "correo": "viceacademica@unihorizonte.edu.co",
+    "cargo": "VICERRECTORA",
+    "area": "VICERRECTORIA ACADEMICA Y DE INVESTIGACIONES",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+    "correo": "direccion.ingenieria@unihorizonte.edu.co",
+    "cargo": "DIRECTORA",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+    "correo": "rectoria@unihorizonte.edu.co",
+    "cargo": "RECTORA",
+    "area": "RECTORIA",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "JOSE NICOLAI CARDENAS PULIDO",
+    "correo": "DIRECCION.TIC@UNIHORIZONTE.EDU.CO",
+    "cargo": "DIRECTOR",
+    "area": "DIRECCION DE TECNOLOGIA",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "EDY MAYERLY GONZALEZ CAÑON",
+    "correo": "direccion.comunicacion@unihorizonte.edu.co",
+    "cargo": "DIRECTORA",
+    "area": "COMUNICACIÓN, ARTE Y MARKETING DIGITAL",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+    "correo": "dir.mercadeo@unihorizonte.edu.co",
+    "cargo": "DIRECTOR",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "OSCAR FERNANDO MORENO CONTRERAS",
+    "correo": "oscar_moreno@unihorizonte.edu.co",
+    "cargo": "DIRECTOR",
+    "area": "VIRTUALIDAD",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "YAMILE PEREIRA GUTIERREZ",
+    "correo": "financiera@unihorizonte.edu.co",
+    "cargo": "VICERRECTORA",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "ANA PATRICIA QUINTERO GONZALEZ",
+    "correo": "bienestar@unihorizonte.edu.co",
+    "cargo": "COORDINADORA",
+    "area": "BIENESTAR",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 11,
+    "nombre": "SANDY VIVIANA SUAVITA PACHON",
+    "correo": "direccion.administracion@unihorizonte.edu.co",
+    "cargo": "DIRECTORA",
+    "area": "FACULTAD CIENCIAS ADMINISTRATIVAS",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 12,
+    "nombre": "ANDRES MAURICIO USCATEGUI CRUZ",
+    "correo": "direccion.derecho@unihorizonte.edu.co",
+    "cargo": "DIRECTOR",
+    "area": "FACULTAD CIENCIAS JURIDICAS",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "LEIDY CONSUELO CARDENAS BARRUETO",
+    "correo": "nomina@unihorizonte.edu.co",
+    "cargo": "COORDINADORA",
+    "area": "TALENTO HUMANO Y NOMINA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 14,
+    "nombre": "ANDREA NATALY AMAYA SERRANO",
+    "correo": "coord.contablefinanciera@unihorizonte.edu.co",
+    "cargo": "COORDINADORA",
+    "area": "FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 15,
+    "nombre": "JULY ALEXANDRA VARGAS PEREZ",
+    "correo": "analistacontable@unihorizonte.edu.co",
+    "cargo": "ANALISTA",
+    "area": "FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 16,
+    "nombre": "LEONARDO DAVID BLANCO SINISTERRA",
+    "correo": "autoevaluacion@unihorizonte.edu.co",
+    "cargo": "COORDINADOR",
+    "area": "ASEGURAMIENTO DE LA CALIDAD",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 17,
+    "nombre": "ANDREA MARIA GOMEZ URUEÑA",
+    "correo": "secretariageneral@unihorizonte.edu.co",
+    "cargo": "SECRETARIA GENERAL",
+    "area": "SECRETARIA GENERAL",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 18,
+    "nombre": "JOSE VICENTE ZORRO RETAVIZCA",
+    "correo": "analistacomercial1@unihorizonte.edu.co",
+    "cargo": "ANALISTA",
+    "area": "PROYECTOS ESPECIALES",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "rectoria@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 19,
+    "nombre": "DIVA MARCELA ROMERO ROJAS",
+    "correo": "recepcion2@unihorizonte.edu.co",
+    "cargo": "RECEPCIONISTA",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 20,
+    "nombre": "DIEGO FERNANDO MONTERO VARGAS",
+    "correo": "mantenimiento@unihorizonte.edu.co",
+    "cargo": "AUXILIAR MANTENIMIENTO, SERVICIOS GENERALES Y MENSAJERIA",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 21,
+    "nombre": "YAKELIN BOHORQUEZ BLANCO",
+    "correo": "serviciosgenerales2@unihorizonte.edu.co",
+    "cargo": "AUXILIAR SERVICIOS GENERALES",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 22,
+    "nombre": "LUZ MERCEDES MARQUEZ ROMERO",
+    "correo": "serviciosgenerales1@unihorizonte.edu.co",
+    "cargo": "AUXILIAR SERVICIOS GENERALES",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 23,
+    "nombre": "DAVID SEBASTIAN GARCIA GOMEZ",
+    "correo": "auxtalentohumano@unihorizonte.edu.co",
+    "cargo": "AUXILIAR ADMINISTRATIVO Y MENSAJERIA",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "financiera@unihorizonte.edu.co",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 24,
+    "nombre": "ALEXANDER NIGRINIS ORTIZ",
+    "correo": "deportes@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "BIENESTAR",
+    "jefeInmediato": {
+      "id": 10,
+      "nombre": "ANA PATRICIA QUINTERO GONZALEZ",
+      "correo": "bienestar@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 25,
+    "nombre": "MARIA NOHELIA ROJAS CABRA",
+    "correo": "cultura@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "BIENESTAR",
+    "jefeInmediato": {
+      "id": 10,
+      "nombre": "ANA PATRICIA QUINTERO GONZALEZ",
+      "correo": "bienestar@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 26,
+    "nombre": "JUANITA RIVERA GUAYAN",
+    "correo": "practicantebienestar@unihorizonte.edu.co",
+    "cargo": "PRACTICANTE UNIVERSITARIA (PSICOLOGIA)",
+    "area": "BIENESTAR",
+    "jefeInmediato": {
+      "id": 10,
+      "nombre": "ANA PATRICIA QUINTERO GONZALEZ",
+      "correo": "bienestar@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 27,
+    "nombre": "DIANA PATRICIA POSADA HERRERA",
+    "correo": "diana_posada@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD CIENCIAS ADMINISTRATIVAS",
+    "jefeInmediato": {
+      "id": 11,
+      "nombre": "SANDY VIVIANA SUAVITA PACHON",
+      "correo": "direccion.administracion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 28,
+    "nombre": "RICARDO RODRIGUEZ PULIDO",
+    "correo": "ricardo_rodriguez@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD CIENCIAS ADMINISTRATIVAS",
+    "jefeInmediato": {
+      "id": 11,
+      "nombre": "SANDY VIVIANA SUAVITA PACHON",
+      "correo": "direccion.administracion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 29,
+    "nombre": "CLAUDIA CRISTINA SEGUANES DIAZ",
+    "correo": "claudia_seguanes@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD CIENCIAS ADMINISTRATIVAS",
+    "jefeInmediato": {
+      "id": 11,
+      "nombre": "SANDY VIVIANA SUAVITA PACHON",
+      "correo": "direccion.administracion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 30,
+    "nombre": "JORGE ORLANDO VALLEJO SUAREZ",
+    "correo": "jorge_vallejo@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD CIENCIAS ADMINISTRATIVAS",
+    "jefeInmediato": {
+      "id": 11,
+      "nombre": "SANDY VIVIANA SUAVITA PACHON",
+      "correo": "direccion.administracion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 31,
+    "nombre": "FREDDY RODRIGUEZ VARGAS",
+    "correo": "freddy_rodriguez@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD CIENCIAS JURIDICAS",
+    "jefeInmediato": {
+      "id": 12,
+      "nombre": "ANDRES MAURICIO USCATEGUI CRUZ",
+      "correo": "direccion.derecho@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 32,
+    "nombre": "JORGE HERNANDO OCHOA OCHOA",
+    "correo": "jorge_ochoa@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "COMUNICACIÓN, ARTE Y MARKETING DIGITAL",
+    "jefeInmediato": {
+      "id": 6,
+      "nombre": "EDY MAYERLY GONZALEZ CAÑON",
+      "correo": "direccion.comunicacion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 33,
+    "nombre": "CRISTIAN CAMILO VEGA RODRIGUEZ",
+    "correo": "cristian_vega@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "COMUNICACIÓN, ARTE Y MARKETING DIGITAL",
+    "jefeInmediato": {
+      "id": 6,
+      "nombre": "EDY MAYERLY GONZALEZ CAÑON",
+      "correo": "direccion.comunicacion@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 34,
+    "nombre": "SERGIO OSORIO HIDALGO",
+    "correo": "sergio_osorio@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 35,
+    "nombre": "ERIKA ANDREA PINILLA ACUÑA",
+    "correo": "erika_pinilla@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 36,
+    "nombre": "LUIS ALBERTO PRIETO OJEDA",
+    "correo": "luis_prieto@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 37,
+    "nombre": "JONATAN QUIÑONES REYES",
+    "correo": "jonatan_quinonez@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 38,
+    "nombre": "JENNY CAROLINA RUEDA MONTES",
+    "correo": "jenny_ruedamontes@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 39,
+    "nombre": "MIGUEL ANDRÉS SALAS CASTRO",
+    "correo": "miguel_salas@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 40,
+    "nombre": "CARLOS ANDRES SIERRA PEÑA",
+    "correo": "carlos_sierra20201@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 41,
+    "nombre": "JOSÉ DANIEL VELEZ OSPINO",
+    "correo": "jose_velez@unihorizonte.edu.co",
+    "cargo": "DOCENTE",
+    "area": "FACULTAD INGENIERIA",
+    "jefeInmediato": {
+      "id": 3,
+      "nombre": "ZULEYMA BARRETO SANCLEMENTE",
+      "correo": "direccion.ingenieria@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 42,
+    "nombre": "JEISON ANDREY MOLINA GUEVARA",
+    "correo": "tecnico2@unihorizonte.edu.co",
+    "cargo": "AUXILIAR",
+    "area": "DIRECCION DE TECNOLOGIA",
+    "jefeInmediato": {
+      "id": 5,
+      "nombre": "JOSE NICOLAI CARDENAS PULIDO",
+      "correo": "DIRECCION.TIC@UNIHORIZONTE.EDU.CO",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 43,
+    "nombre": "JOSÉ GREGORIO TURIZO TURIZO",
+    "correo": "tecnico1@unihorizonte.edu.co",
+    "cargo": "ASISTENTE",
+    "area": "DIRECCION DE TECNOLOGIA",
+    "jefeInmediato": {
+      "id": 5,
+      "nombre": "JOSE NICOLAI CARDENAS PULIDO",
+      "correo": "DIRECCION.TIC@UNIHORIZONTE.EDU.CO",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 44,
+    "nombre": "MARIA ANGELICA CARDENAS VARGAS",
+    "correo": "soporte_lms@unihorizonte.edu.co",
+    "cargo": "ADMINISTRADORA PLATAFORMA LMS",
+    "area": "VIRTUALIDAD",
+    "jefeInmediato": {
+      "id": 8,
+      "nombre": "OSCAR FERNANDO MORENO CONTRERAS",
+      "correo": "oscar_moreno@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 45,
+    "nombre": "ADRIANA CAROLINA DOMINGUEZ HERRERA",
+    "correo": "disenoinstruccional2@unihorizonte.edu.co",
+    "cargo": "DISEÑADOR INSTRUCCIONAL",
+    "area": "VIRTUALIDAD",
+    "jefeInmediato": {
+      "id": 8,
+      "nombre": "OSCAR FERNANDO MORENO CONTRERAS",
+      "correo": "oscar_moreno@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 46,
+    "nombre": "MARIA PAULA HUERTAS PRIETO",
+    "correo": "disenovirtual1@unihorizonte.edu.co",
+    "cargo": "DISEÑADOR GRAFICO E-LEARNING",
+    "area": "VIRTUALIDAD",
+    "jefeInmediato": {
+      "id": 8,
+      "nombre": "OSCAR FERNANDO MORENO CONTRERAS",
+      "correo": "oscar_moreno@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 47,
+    "nombre": "BRANDON STEVEN RAMIREZ CARRERO",
+    "correo": "disenovirtual2@unihorizonte.edu.co",
+    "cargo": "DISEÑADOR GRAFICO E-LEARNING",
+    "area": "VIRTUALIDAD",
+    "jefeInmediato": {
+      "id": 8,
+      "nombre": "OSCAR FERNANDO MORENO CONTRERAS",
+      "correo": "oscar_moreno@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 48,
+    "nombre": "SOL ANGEL GUERRERO MEJIA",
+    "correo": "biblioteca@unihorizonte.edu.co",
+    "cargo": "ASISTENTE DE BIBLIOTECA",
+    "area": "VICERRECTORIA ACADEMICA Y DE INVESTIGACIONES",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 49,
+    "nombre": "LINA PAOLA ALVAREZ REALPE",
+    "correo": "coord.academica@unihorizonte.edu.co",
+    "cargo": "COORDINADORA ACADEMICA",
+    "area": "VICERRECTORIA ACADEMICA Y DE INVESTIGACIONES",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 50,
+    "nombre": "WILMAR YESID SUAREZ VILLAIZON",
+    "correo": "dirinvestigaciones@unihorizonte.edu.co",
+    "cargo": "DIRECTOR DE INVESTIGACIONES",
+    "area": "VICERRECTORIA ACADEMICA Y DE INVESTIGACIONES",
+    "jefeInmediato": {
+      "id": 2,
+      "nombre": "JAYME SHIRLEEY BAEZ LOPEZ",
+      "correo": "viceacademica@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 51,
+    "nombre": "YENNY MARCELA CARRILLO POTE",
+    "correo": "admisiones@unihorizonte.edu.co",
+    "cargo": "AUXILIAR DE ADMISIONES",
+    "area": "ADMISIONES, REGISTRO Y CONTROL",
+    "jefeInmediato": {
+      "id": 1,
+      "nombre": "MARISOL ANGULO",
+      "correo": "direccion.registroycontrol@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 52,
+    "nombre": "ANGEE CAROLINA PACHECO CAMARGO",
+    "correo": "asisregistro@unihorizonte.edu.co",
+    "cargo": "ASISTENTE",
+    "area": "ADMISIONES, REGISTRO Y CONTROL",
+    "jefeInmediato": {
+      "id": 1,
+      "nombre": "MARISOL ANGULO",
+      "correo": "direccion.registroycontrol@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 53,
+    "nombre": "JOSE ALI NAZARETH LINARES TORREALBA",
+    "correo": "comunicaciones@unihorizonte.edu.co",
+    "cargo": "COORDINADOR DE COMUNICACIONES",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 54,
+    "nombre": "ERICK SANTIAGO ESPEJO CONTRERAS",
+    "correo": "disenadorgrafico@unihorizonte.edu.co",
+    "cargo": "DISEÑADOR GRAFICO",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 55,
+    "nombre": "CATHERINE MARIA PINZON GOMEZ",
+    "correo": "Coord.mercadeo@unihorizonte.edu.co",
+    "cargo": "LIDER",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 56,
+    "nombre": "JUAN CAMILO FLOREZ OSORIO",
+    "correo": "agentecall4@unihorizonte.edu.co",
+    "cargo": "ASESOR COMERCIAL",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 57,
+    "nombre": "CLAUDIA MARCELA MARTINEZ",
+    "correo": "agentecall2@unihorizonte.edu.co",
+    "cargo": "ASESOR COMERCIAL",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 58,
+    "nombre": "SANDRA JOHANNA SANABRIA TINJACA",
+    "correo": "agentecall5@unihorizonte.edu.co",
+    "cargo": "ASESOR COMERCIAL",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 59,
+    "nombre": "JOSE DAVID SERRANO VELA",
+    "correo": "agentecall3@unihorizonte.edu.co",
+    "cargo": "ASESOR COMERCIAL",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 60,
+    "nombre": "ESMERALDA CARRILLO POVEDA",
+    "correo": "auxiliarmercadeo@unihorizonte.edu.co",
+    "cargo": "AUXILIAR",
+    "area": "RELACIONAMIENTO Y NUEVOS NEGOCIOS",
+    "jefeInmediato": {
+      "id": 7,
+      "nombre": "GIOVANNY ANDRES HERRERA RIVERA",
+      "correo": "dir.mercadeo@unihorizonte.edu.co",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 61,
+    "nombre": "Admin Supremo",
+    "correo": "admin@admin.com",
+    "cargo": "Admin",
+    "area": null,
+    "jefeInmediato": null
+  }
+]

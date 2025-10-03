@@ -1,0 +1,2697 @@
+[
+  {
+    "user_id": 7643125,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "06:52:04",
+          "out_of_institution_hours": "03:15:55",
+          "arrival_time": "09:46:25",
+          "exit_time": "19:54:24"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "08:54:02",
+          "out_of_institution_hours": "02:52:00",
+          "arrival_time": "08:06:02",
+          "exit_time": "19:52:04"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "09:06:44",
+          "out_of_institution_hours": "00:59:32",
+          "arrival_time": "10:10:35",
+          "exit_time": "20:16:51"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "08:34:35",
+          "out_of_institution_hours": "01:36:24",
+          "arrival_time": "10:02:17",
+          "exit_time": "20:13:16"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "10:28:00",
+          "out_of_institution_hours": "00:14:53",
+          "arrival_time": "10:31:12",
+          "exit_time": "21:14:05"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "04:35:48",
+          "out_of_institution_hours": "00:09:14",
+          "arrival_time": "07:26:46",
+          "exit_time": "12:11:48"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "08:24:09",
+          "out_of_institution_hours": "01:35:39",
+          "arrival_time": "08:18:01",
+          "exit_time": "18:17:49"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "10:34:27",
+          "out_of_institution_hours": "00:57:15",
+          "arrival_time": "08:27:00",
+          "exit_time": "19:58:42"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "09:45:57",
+          "out_of_institution_hours": "00:31:54",
+          "arrival_time": "08:16:04",
+          "exit_time": "18:33:55"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "10:13:02",
+          "out_of_institution_hours": "00:00:39",
+          "arrival_time": "08:15:10",
+          "exit_time": "18:28:51"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "08:12:30",
+          "out_of_institution_hours": "00:36:59",
+          "arrival_time": "08:13:26",
+          "exit_time": "17:02:55"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "08:46:25",
+          "out_of_institution_hours": "00:55:46",
+          "arrival_time": "08:19:05",
+          "exit_time": "18:01:16"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "09:36:08",
+          "out_of_institution_hours": "00:40:45",
+          "arrival_time": "08:08:27",
+          "exit_time": "18:25:20"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "07:33:14",
+          "out_of_institution_hours": "01:05:31",
+          "arrival_time": "08:25:28",
+          "exit_time": "17:04:13"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:48:49",
+          "out_of_institution_hours": "00:10:38",
+          "arrival_time": "08:03:29",
+          "exit_time": "17:02:56"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "04:44:02",
+          "out_of_institution_hours": "00:09:59",
+          "arrival_time": "07:09:58",
+          "exit_time": "12:03:59"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "10:24:30",
+          "out_of_institution_hours": "00:29:13",
+          "arrival_time": "08:08:28",
+          "exit_time": "19:02:11"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "09:48:20",
+          "out_of_institution_hours": "00:18:24",
+          "arrival_time": "08:17:44",
+          "exit_time": "18:24:28"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "09:41:39",
+          "out_of_institution_hours": "00:25:16",
+          "arrival_time": "09:07:21",
+          "exit_time": "19:14:16"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "08:29:07",
+          "out_of_institution_hours": "01:30:40",
+          "arrival_time": "08:15:30",
+          "exit_time": "18:15:17"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "10:47:14",
+          "out_of_institution_hours": "00:09:56",
+          "arrival_time": "08:14:56",
+          "exit_time": "19:12:06"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 52074596,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "08:58:13",
+          "out_of_institution_hours": "00:22:58",
+          "arrival_time": "07:42:40",
+          "exit_time": "17:03:51"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "10:37:25",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:06:53",
+          "exit_time": "19:44:18"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "09:40:34",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:52:24",
+          "exit_time": "19:32:58"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "09:03:22",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:56:43",
+          "exit_time": "17:00:05"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "07:56:47",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:03:23",
+          "exit_time": "17:00:10"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "05:28:03",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:46:33",
+          "exit_time": "12:14:36"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "10:07:24",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:38:06",
+          "exit_time": "17:45:30"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:09:20",
+          "out_of_institution_hours": "00:51:35",
+          "arrival_time": "07:58:28",
+          "exit_time": "17:59:23"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "10:00:35",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:53:36",
+          "exit_time": "17:54:11"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "06:31:59",
+          "out_of_institution_hours": "01:00:49",
+          "arrival_time": "10:26:41",
+          "exit_time": "17:59:29"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "08:28:42",
+          "out_of_institution_hours": "00:40:43",
+          "arrival_time": "07:49:39",
+          "exit_time": "16:59:04"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "09:34:11",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:33:45",
+          "exit_time": "17:07:56"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:36:15",
+          "out_of_institution_hours": "00:53:10",
+          "arrival_time": "07:43:26",
+          "exit_time": "17:12:51"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "08:13:35",
+          "out_of_institution_hours": "00:47:22",
+          "arrival_time": "07:59:56",
+          "exit_time": "17:00:53"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:05:54",
+          "out_of_institution_hours": "00:36:17",
+          "arrival_time": "08:38:02",
+          "exit_time": "17:20:13"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "04:57:25",
+          "out_of_institution_hours": "00:02:19",
+          "arrival_time": "06:58:16",
+          "exit_time": "11:58:00"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "10:04:02",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:51:25",
+          "exit_time": "17:55:27"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "07:11:26",
+          "out_of_institution_hours": "02:29:43",
+          "arrival_time": "07:56:54",
+          "exit_time": "17:38:03"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "09:14:12",
+          "out_of_institution_hours": "00:55:25",
+          "arrival_time": "07:40:55",
+          "exit_time": "17:50:32"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:00:43",
+          "exit_time": null
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "09:38:51",
+          "out_of_institution_hours": "00:36:39",
+          "arrival_time": "07:39:45",
+          "exit_time": "17:55:15"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 52788780,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "06:59:09",
+          "out_of_institution_hours": "02:11:30",
+          "arrival_time": "09:03:49",
+          "exit_time": "18:14:28"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "02:42:35",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:15:56",
+          "exit_time": "11:58:31"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:29:10",
+          "out_of_institution_hours": "01:30:00",
+          "arrival_time": "09:10:57",
+          "exit_time": "20:10:07"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "10:49:25",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:06:00",
+          "exit_time": "19:55:25"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "08:49:39",
+          "out_of_institution_hours": "01:16:07",
+          "arrival_time": "08:46:43",
+          "exit_time": "18:52:29"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "08:24:18",
+          "out_of_institution_hours": "01:31:16",
+          "arrival_time": "08:59:53",
+          "exit_time": "18:55:27"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "04:05:16",
+          "out_of_institution_hours": "00:54:26",
+          "arrival_time": "06:45:47",
+          "exit_time": "11:45:29"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "08:59:25",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:15:53",
+          "exit_time": "18:15:18"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:01:01",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:00:13",
+          "exit_time": "18:01:14"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "04:16:16",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "12:07:53",
+          "exit_time": "16:24:09"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "09:08:14",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:57:23",
+          "exit_time": "18:05:37"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:45:54",
+          "out_of_institution_hours": "00:14:37",
+          "arrival_time": "09:01:49",
+          "exit_time": "18:02:20"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "07:24:40",
+          "out_of_institution_hours": "01:41:04",
+          "arrival_time": "08:58:20",
+          "exit_time": "18:04:04"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:00:56",
+          "out_of_institution_hours": "01:01:17",
+          "arrival_time": "09:09:22",
+          "exit_time": "18:11:35"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "02:57:57",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:03:28",
+          "exit_time": "12:01:25"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "08:15:20",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:11:43",
+          "exit_time": "17:27:03"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "08:45:19",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:00:40",
+          "exit_time": "17:45:59"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "07:58:48",
+          "out_of_institution_hours": "00:56:39",
+          "arrival_time": "09:02:29",
+          "exit_time": "17:57:56"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "08:51:31",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:05:35",
+          "exit_time": "17:57:06"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "07:30:13",
+          "out_of_institution_hours": "00:58:37",
+          "arrival_time": "09:34:25",
+          "exit_time": "18:03:15"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "03:35:57",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:33:07",
+          "exit_time": "12:09:04"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 52960673,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "SATURDAY 9": {
+          "total_worked_hours": "04:09:54",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "14:01:01",
+          "exit_time": "18:10:55"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "03:15:40",
+          "out_of_institution_hours": "00:33:48",
+          "arrival_time": "14:21:14",
+          "exit_time": "18:10:42"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "03:11:53",
+          "out_of_institution_hours": "00:45:12",
+          "arrival_time": "14:12:14",
+          "exit_time": "18:09:19"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "03:28:56",
+          "out_of_institution_hours": "00:48:04",
+          "arrival_time": "14:04:37",
+          "exit_time": "18:21:37"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 53089773,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:44:18",
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 79838527,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "THURSDAY 14": {
+          "total_worked_hours": "02:07:38",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "19:34:15",
+          "exit_time": "21:41:53"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "03:39:14",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "17:57:29",
+          "exit_time": "21:36:43"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "06:48:11",
+          "out_of_institution_hours": "03:01:41",
+          "arrival_time": "07:11:04",
+          "exit_time": "17:00:56"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "03:08:03",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "17:32:25",
+          "exit_time": "20:40:28"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "02:22:08",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "17:50:20",
+          "exit_time": "20:12:28"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "02:22:06",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "19:18:43",
+          "exit_time": "21:40:49"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "03:27:37",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:30:41",
+          "exit_time": "21:58:18"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "07:55:18",
+          "out_of_institution_hours": "01:05:26",
+          "arrival_time": "07:19:11",
+          "exit_time": "16:19:55"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "03:44:45",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "17:54:38",
+          "exit_time": "21:39:23"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "01:40:22",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:28:26",
+          "exit_time": "20:08:48"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "02:09:23",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:15:41",
+          "exit_time": "20:25:04"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "02:22:28",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "19:10:35",
+          "exit_time": "21:33:03"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "06:48:26",
+          "out_of_institution_hours": "03:07:53",
+          "arrival_time": "07:20:00",
+          "exit_time": "17:16:19"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 80016388,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "SATURDAY 9": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:02:53",
+          "exit_time": null
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "THURSDAY 14": {
+          "total_worked_hours": "01:13:42",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:23:35",
+          "exit_time": "21:37:17"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "02:13:36",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:49:49",
+          "exit_time": "16:03:25"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "THURSDAY 21": {
+          "total_worked_hours": "01:18:05",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:17:06",
+          "exit_time": "21:35:11"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "02:12:47",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:47:35",
+          "exit_time": "16:00:22"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "THURSDAY 28": {
+          "total_worked_hours": "01:16:13",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:11:04",
+          "exit_time": "21:27:17"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000142384,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "09:07:15",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:58:17",
+          "exit_time": "18:05:32"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "10:54:38",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:58:38",
+          "exit_time": "19:53:16"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "10:50:18",
+          "out_of_institution_hours": "00:05:19",
+          "arrival_time": "09:01:25",
+          "exit_time": "19:57:02"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "09:58:07",
+          "out_of_institution_hours": "00:20:44",
+          "arrival_time": "08:59:02",
+          "exit_time": "19:17:53"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:53:27",
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000384044,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "WEDNESDAY 20": {
+          "total_worked_hours": "02:00:26",
+          "out_of_institution_hours": "00:19:28",
+          "arrival_time": "17:39:13",
+          "exit_time": "19:59:07"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "07:48:57",
+          "out_of_institution_hours": "00:22:29",
+          "arrival_time": "11:54:29",
+          "exit_time": "20:05:55"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "06:29:36",
+          "out_of_institution_hours": "00:30:44",
+          "arrival_time": "12:56:34",
+          "exit_time": "19:56:54"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "06:46:29",
+          "out_of_institution_hours": "00:04:00",
+          "arrival_time": "12:54:01",
+          "exit_time": "19:44:30"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "07:40:54",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "11:55:10",
+          "exit_time": "19:36:04"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "07:20:54",
+          "out_of_institution_hours": "00:23:08",
+          "arrival_time": "12:13:09",
+          "exit_time": "19:57:11"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "08:00:35",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "11:54:49",
+          "exit_time": "19:55:24"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "06:49:06",
+          "out_of_institution_hours": "00:50:04",
+          "arrival_time": "12:49:20",
+          "exit_time": "20:28:30"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "06:32:54",
+          "out_of_institution_hours": "00:01:39",
+          "arrival_time": "08:06:49",
+          "exit_time": "14:41:22"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000620036,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "08:50:36",
+          "out_of_institution_hours": "00:22:22",
+          "arrival_time": "09:42:15",
+          "exit_time": "18:55:13"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "03:08:49",
+          "out_of_institution_hours": "00:43:16",
+          "arrival_time": "08:50:21",
+          "exit_time": "12:42:26"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:19:18",
+          "out_of_institution_hours": "00:06:48",
+          "arrival_time": "11:29:58",
+          "exit_time": "20:56:04"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "08:55:27",
+          "out_of_institution_hours": "00:28:45",
+          "arrival_time": "11:22:33",
+          "exit_time": "20:46:45"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "07:53:45",
+          "out_of_institution_hours": "01:10:18",
+          "arrival_time": "11:24:04",
+          "exit_time": "20:28:07"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "09:16:40",
+          "out_of_institution_hours": "00:48:06",
+          "arrival_time": "10:22:22",
+          "exit_time": "20:27:08"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "04:10:49",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:57:25",
+          "exit_time": "13:08:14"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "06:26:59",
+          "out_of_institution_hours": "00:36:03",
+          "arrival_time": "10:59:56",
+          "exit_time": "18:02:58"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:09:28",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:00:07",
+          "exit_time": "19:09:35"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "08:47:32",
+          "out_of_institution_hours": "00:36:30",
+          "arrival_time": "09:50:51",
+          "exit_time": "19:14:53"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "08:24:38",
+          "out_of_institution_hours": "00:40:59",
+          "arrival_time": "10:00:20",
+          "exit_time": "19:05:57"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "08:11:26",
+          "out_of_institution_hours": "00:43:19",
+          "arrival_time": "10:03:37",
+          "exit_time": "18:58:22"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "03:41:02",
+          "out_of_institution_hours": "00:17:58",
+          "arrival_time": "09:06:45",
+          "exit_time": "13:05:45"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "08:37:58",
+          "out_of_institution_hours": "00:33:15",
+          "arrival_time": "09:59:54",
+          "exit_time": "19:11:07"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:19:15",
+          "out_of_institution_hours": "00:52:07",
+          "arrival_time": "09:50:37",
+          "exit_time": "19:01:59"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "07:10:51",
+          "out_of_institution_hours": "01:38:27",
+          "arrival_time": "10:13:06",
+          "exit_time": "19:02:24"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:32:03",
+          "out_of_institution_hours": "00:27:33",
+          "arrival_time": "10:00:54",
+          "exit_time": "19:00:30"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "03:01:03",
+          "out_of_institution_hours": "00:10:16",
+          "arrival_time": "09:06:29",
+          "exit_time": "12:17:48"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:57:20",
+          "exit_time": null
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "03:35:25",
+          "out_of_institution_hours": "00:15:43",
+          "arrival_time": "15:16:51",
+          "exit_time": "19:07:59"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "01:51:58",
+          "out_of_institution_hours": "00:50:02",
+          "arrival_time": "17:46:29",
+          "exit_time": "20:28:29"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "03:04:28",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:07:08",
+          "exit_time": "12:11:36"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000622537,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "SATURDAY 2": {
+          "total_worked_hours": "08:26:02",
+          "out_of_institution_hours": "00:02:43",
+          "arrival_time": "08:48:34",
+          "exit_time": "17:17:19"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "13:21:19",
+          "out_of_institution_hours": "00:13:15",
+          "arrival_time": "08:07:17",
+          "exit_time": "21:41:51"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "14:20:13",
+          "out_of_institution_hours": "00:20:43",
+          "arrival_time": "07:04:54",
+          "exit_time": "21:45:50"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "13:02:06",
+          "out_of_institution_hours": "00:31:23",
+          "arrival_time": "07:51:50",
+          "exit_time": "21:25:19"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "11:28:22",
+          "out_of_institution_hours": "01:31:00",
+          "arrival_time": "08:31:44",
+          "exit_time": "21:31:06"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "03:06:58",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:16:21",
+          "exit_time": "12:23:19"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "13:33:39",
+          "out_of_institution_hours": "01:12:52",
+          "arrival_time": "07:28:15",
+          "exit_time": "22:14:46"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "12:46:15",
+          "out_of_institution_hours": "00:56:55",
+          "arrival_time": "08:03:14",
+          "exit_time": "21:46:24"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "13:02:17",
+          "out_of_institution_hours": "00:55:56",
+          "arrival_time": "08:10:47",
+          "exit_time": "22:09:00"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "13:15:48",
+          "out_of_institution_hours": "01:01:36",
+          "arrival_time": "07:44:26",
+          "exit_time": "22:01:50"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "13:58:03",
+          "out_of_institution_hours": "00:36:10",
+          "arrival_time": "07:43:07",
+          "exit_time": "22:17:20"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "07:21:30",
+          "out_of_institution_hours": "00:36:10",
+          "arrival_time": "08:30:32",
+          "exit_time": "16:28:12"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "13:37:03",
+          "out_of_institution_hours": "00:23:48",
+          "arrival_time": "07:21:36",
+          "exit_time": "21:22:27"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "09:58:56",
+          "out_of_institution_hours": "01:31:07",
+          "arrival_time": "07:49:37",
+          "exit_time": "19:19:40"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "12:16:56",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:17:43",
+          "exit_time": "20:34:39"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "13:49:59",
+          "out_of_institution_hours": "00:43:55",
+          "arrival_time": "07:13:31",
+          "exit_time": "21:47:25"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "11:02:27",
+          "out_of_institution_hours": "00:06:48",
+          "arrival_time": "08:12:31",
+          "exit_time": "19:21:46"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "12:48:49",
+          "out_of_institution_hours": "00:26:34",
+          "arrival_time": "08:53:32",
+          "exit_time": "22:08:55"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "06:30:46",
+          "out_of_institution_hours": "00:05:02",
+          "arrival_time": "07:23:20",
+          "exit_time": "13:59:08"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "13:22:29",
+          "out_of_institution_hours": "00:51:22",
+          "arrival_time": "06:59:26",
+          "exit_time": "21:13:17"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "13:25:54",
+          "out_of_institution_hours": "00:17:09",
+          "arrival_time": "08:19:34",
+          "exit_time": "22:02:37"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "13:11:27",
+          "out_of_institution_hours": "00:03:42",
+          "arrival_time": "07:52:50",
+          "exit_time": "21:07:59"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "05:33:55",
+          "out_of_institution_hours": "00:36:49",
+          "arrival_time": "08:56:26",
+          "exit_time": "15:07:10"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000623453,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "12:03:59"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "08:59:24",
+          "out_of_institution_hours": "00:48:06",
+          "arrival_time": "08:16:49",
+          "exit_time": "18:04:19"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "08:51:06",
+          "out_of_institution_hours": "01:24:02",
+          "arrival_time": "08:49:27",
+          "exit_time": "19:04:35"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "08:57:44",
+          "out_of_institution_hours": "00:31:16",
+          "arrival_time": "07:35:34",
+          "exit_time": "17:04:34"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "08:28:30",
+          "out_of_institution_hours": "00:30:32",
+          "arrival_time": "10:08:32",
+          "exit_time": "19:07:34"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "08:57:47",
+          "out_of_institution_hours": "00:10:04",
+          "arrival_time": "08:00:10",
+          "exit_time": "17:08:01"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "03:28:55",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:43:18",
+          "exit_time": "12:12:13"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000727617,
+    "semanas": {
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "07:44:34",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:49:30",
+          "exit_time": "21:34:04"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "08:22:30",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:42:25",
+          "exit_time": "22:04:55"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "07:35:51",
+          "out_of_institution_hours": "00:06:13",
+          "arrival_time": "13:48:35",
+          "exit_time": "21:30:39"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "08:01:08",
+          "out_of_institution_hours": "00:02:39",
+          "arrival_time": "13:54:26",
+          "exit_time": "21:58:13"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "08:39:37",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "12:37:15",
+          "exit_time": "21:16:52"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "06:01:37",
+          "out_of_institution_hours": "00:01:39",
+          "arrival_time": "12:19:04",
+          "exit_time": "18:22:20"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1000773690,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "02:13:57",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:56:42",
+          "exit_time": "16:10:39"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "03:06:57",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:56:43",
+          "exit_time": "12:03:40"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:58:10",
+          "out_of_institution_hours": "00:20:32",
+          "arrival_time": "07:57:49",
+          "exit_time": "18:16:31"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "08:54:58",
+          "out_of_institution_hours": "00:07:20",
+          "arrival_time": "10:10:04",
+          "exit_time": "19:12:22"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "03:36:52",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:43:45",
+          "exit_time": "17:20:37"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "07:48:05",
+          "out_of_institution_hours": "01:24:07",
+          "arrival_time": "07:54:03",
+          "exit_time": "17:06:15"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "04:05:41",
+          "out_of_institution_hours": "00:05:20",
+          "arrival_time": "08:53:20",
+          "exit_time": "13:04:21"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "09:18:10",
+          "out_of_institution_hours": "00:18:38",
+          "arrival_time": "08:29:52",
+          "exit_time": "18:06:40"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "08:53:24",
+          "out_of_institution_hours": "00:32:28",
+          "arrival_time": "07:50:11",
+          "exit_time": "17:16:03"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "09:01:25",
+          "out_of_institution_hours": "00:09:22",
+          "arrival_time": "09:53:01",
+          "exit_time": "19:03:48"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "09:07:46",
+          "out_of_institution_hours": "00:08:53",
+          "arrival_time": "07:53:25",
+          "exit_time": "17:10:04"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "03:18:16",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:45:48",
+          "exit_time": "13:04:04"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "08:46:38",
+          "out_of_institution_hours": "00:08:05",
+          "arrival_time": "10:07:31",
+          "exit_time": "19:02:14"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "09:55:15",
+          "out_of_institution_hours": "00:18:14",
+          "arrival_time": "07:57:39",
+          "exit_time": "18:11:08"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:11:43",
+          "out_of_institution_hours": "00:42:00",
+          "arrival_time": "08:08:23",
+          "exit_time": "17:02:06"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "03:00:14",
+          "out_of_institution_hours": "00:08:32",
+          "arrival_time": "09:52:59",
+          "exit_time": "13:01:45"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "09:23:23",
+          "out_of_institution_hours": "00:45:20",
+          "arrival_time": "08:53:22",
+          "exit_time": "19:02:05"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "09:20:42",
+          "out_of_institution_hours": "00:08:50",
+          "arrival_time": "09:31:38",
+          "exit_time": "19:01:10"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "09:00:18",
+          "out_of_institution_hours": "00:27:16",
+          "arrival_time": "07:54:38",
+          "exit_time": "17:22:12"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1001173690,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "10:02:27",
+          "out_of_institution_hours": "00:45:32",
+          "arrival_time": "08:47:43",
+          "exit_time": "19:35:42"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "02:56:15",
+          "out_of_institution_hours": "00:01:34",
+          "arrival_time": "09:35:34",
+          "exit_time": "12:33:23"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "08:13:35",
+          "out_of_institution_hours": "02:42:30",
+          "arrival_time": "08:23:30",
+          "exit_time": "19:19:35"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "12:03:46",
+          "out_of_institution_hours": "01:00:15",
+          "arrival_time": "08:17:32",
+          "exit_time": "21:21:33"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "10:59:14",
+          "out_of_institution_hours": "01:43:06",
+          "arrival_time": "08:12:02",
+          "exit_time": "20:54:22"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "11:50:31",
+          "out_of_institution_hours": "00:18:08",
+          "arrival_time": "08:27:03",
+          "exit_time": "20:35:42"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "02:29:00",
+          "out_of_institution_hours": "00:05:15",
+          "arrival_time": "09:48:54",
+          "exit_time": "12:23:09"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "12:41:04",
+          "out_of_institution_hours": "01:15:11",
+          "arrival_time": "08:18:36",
+          "exit_time": "22:14:51"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "12:10:10",
+          "out_of_institution_hours": "00:48:04",
+          "arrival_time": "08:19:56",
+          "exit_time": "21:18:10"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "08:00:16",
+          "out_of_institution_hours": "00:43:15",
+          "arrival_time": "13:12:08",
+          "exit_time": "21:55:39"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "09:06:21",
+          "out_of_institution_hours": "04:06:07",
+          "arrival_time": "08:14:25",
+          "exit_time": "21:26:53"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "13:04:44",
+          "out_of_institution_hours": "00:29:52",
+          "arrival_time": "08:30:04",
+          "exit_time": "22:04:40"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "05:51:14",
+          "out_of_institution_hours": "00:51:08",
+          "arrival_time": "09:09:20",
+          "exit_time": "15:51:42"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "11:08:32",
+          "out_of_institution_hours": "01:38:46",
+          "arrival_time": "08:43:26",
+          "exit_time": "21:30:44"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "10:51:48",
+          "out_of_institution_hours": "02:53:22",
+          "arrival_time": "08:16:26",
+          "exit_time": "22:01:36"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "09:56:09",
+          "out_of_institution_hours": "03:21:36",
+          "arrival_time": "08:28:15",
+          "exit_time": "21:46:00"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "04:03:57",
+          "out_of_institution_hours": "02:27:40",
+          "arrival_time": "08:00:34",
+          "exit_time": "14:32:11"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "05:05:30",
+          "out_of_institution_hours": "01:04:51",
+          "arrival_time": "13:11:30",
+          "exit_time": "19:21:51"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "10:30:28",
+          "out_of_institution_hours": "02:12:52",
+          "arrival_time": "08:04:30",
+          "exit_time": "20:47:50"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "11:28:33",
+          "out_of_institution_hours": "01:39:29",
+          "arrival_time": "08:06:05",
+          "exit_time": "21:14:07"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "12:11:02",
+          "out_of_institution_hours": "00:49:22",
+          "arrival_time": "08:14:41",
+          "exit_time": "21:15:05"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "11:14:44",
+          "out_of_institution_hours": "01:26:11",
+          "arrival_time": "08:48:49",
+          "exit_time": "21:29:44"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "09:38:56",
+          "out_of_institution_hours": "01:41:30",
+          "arrival_time": "08:40:51",
+          "exit_time": "20:01:17"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1012325306,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:39:08",
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1013618552,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1018432702,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "05:10:47",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "14:29:22",
+          "exit_time": "19:40:09"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "04:37:25",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:58:36",
+          "exit_time": "12:36:01"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:33:26",
+          "out_of_institution_hours": "01:08:19",
+          "arrival_time": "10:13:53",
+          "exit_time": "20:55:38"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "09:09:12",
+          "out_of_institution_hours": "00:51:57",
+          "arrival_time": "11:00:41",
+          "exit_time": "21:01:50"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "09:38:14",
+          "out_of_institution_hours": "00:29:46",
+          "arrival_time": "09:09:46",
+          "exit_time": "19:17:46"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "10:51:30",
+          "out_of_institution_hours": "01:05:32",
+          "arrival_time": "08:15:50",
+          "exit_time": "20:12:52"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "06:44:52",
+          "out_of_institution_hours": "01:40:31",
+          "arrival_time": "06:28:19",
+          "exit_time": "14:53:42"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "10:13:39",
+          "out_of_institution_hours": "01:38:21",
+          "arrival_time": "08:19:51",
+          "exit_time": "20:11:51"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "10:09:13",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:39:50",
+          "exit_time": "18:49:03"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "05:17:14",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:01:42",
+          "exit_time": "14:18:56"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "10:37:11",
+          "out_of_institution_hours": "00:38:19",
+          "arrival_time": "08:52:11",
+          "exit_time": "20:07:41"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "09:57:36",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:58:22",
+          "exit_time": "18:55:58"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "06:03:24",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:56:44",
+          "exit_time": "13:00:08"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "10:03:00",
+          "out_of_institution_hours": "00:30:21",
+          "arrival_time": "08:38:28",
+          "exit_time": "19:11:49"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "09:47:50",
+          "out_of_institution_hours": "00:53:29",
+          "arrival_time": "08:38:50",
+          "exit_time": "19:20:09"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "10:40:50",
+          "out_of_institution_hours": "00:17:16",
+          "arrival_time": "08:45:22",
+          "exit_time": "19:43:28"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "10:19:44",
+          "out_of_institution_hours": "00:30:38",
+          "arrival_time": "08:49:52",
+          "exit_time": "19:40:14"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "03:28:18",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:13:22",
+          "exit_time": "12:41:40"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "09:19:21",
+          "out_of_institution_hours": "00:56:55",
+          "arrival_time": "08:59:24",
+          "exit_time": "19:15:40"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "10:10:05",
+          "out_of_institution_hours": "00:28:30",
+          "arrival_time": "08:34:00",
+          "exit_time": "19:12:35"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "10:42:07",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:27:27",
+          "exit_time": "19:09:34"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "04:55:35",
+          "out_of_institution_hours": "00:42:24",
+          "arrival_time": "07:06:31",
+          "exit_time": "12:44:30"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1018463015,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "SATURDAY 9": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:25:57",
+          "exit_time": null
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:48:24",
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1020771499,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "TUESDAY 12": {
+          "total_worked_hours": "00:00:06",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:19:20",
+          "exit_time": "20:19:26"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "-1:59:48",
+          "out_of_institution_hours": "00:00:06",
+          "arrival_time": "19:58:32",
+          "exit_time": "19:58:26"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "01:35:01",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:47:45",
+          "exit_time": "20:22:46"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "01:07:27",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:40:46",
+          "exit_time": "19:48:13"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "01:07:52",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:35:43",
+          "exit_time": "19:43:35"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "01:24:53",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:32:20",
+          "exit_time": "19:57:13"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "01:41:19",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:08:35",
+          "exit_time": "21:49:54"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "01:42:21",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:26:01",
+          "exit_time": "20:08:22"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "02:45:05",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:45:53",
+          "exit_time": "21:30:58"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "01:31:15",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:58:44",
+          "exit_time": "20:29:59"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1021664909,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "02:35:09",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:56:41",
+          "exit_time": "16:31:50"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "03:09:57",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:53:38",
+          "exit_time": "12:03:35"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:35:23",
+          "out_of_institution_hours": "00:45:36",
+          "arrival_time": "07:41:02",
+          "exit_time": "18:02:01"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "08:55:13",
+          "out_of_institution_hours": "00:44:55",
+          "arrival_time": "07:42:42",
+          "exit_time": "17:22:50"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "08:10:33",
+          "out_of_institution_hours": "01:09:13",
+          "arrival_time": "07:53:17",
+          "exit_time": "17:13:03"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "08:32:31",
+          "out_of_institution_hours": "00:51:53",
+          "arrival_time": "07:41:47",
+          "exit_time": "17:06:11"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "03:01:05",
+          "out_of_institution_hours": "00:11:49",
+          "arrival_time": "08:53:31",
+          "exit_time": "12:06:25"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "09:12:17",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:51:38",
+          "exit_time": "18:03:55"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:24:12",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:45:56",
+          "exit_time": "17:10:08"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "02:41:54",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:22:56",
+          "exit_time": "16:04:50"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "07:57:20",
+          "out_of_institution_hours": "01:12:31",
+          "arrival_time": "09:53:02",
+          "exit_time": "19:02:53"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "09:19:02",
+          "out_of_institution_hours": "00:09:07",
+          "arrival_time": "07:48:14",
+          "exit_time": "17:16:23"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "02:53:31",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:37:23",
+          "exit_time": "11:30:54"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "08:33:48",
+          "out_of_institution_hours": "00:41:42",
+          "arrival_time": "07:58:59",
+          "exit_time": "17:14:29"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:00:03",
+          "out_of_institution_hours": "01:20:15",
+          "arrival_time": "07:50:04",
+          "exit_time": "17:10:22"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "09:12:23",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:51:41",
+          "exit_time": "17:04:04"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "03:16:23",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:54:41",
+          "exit_time": "12:11:04"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "09:33:14",
+          "out_of_institution_hours": "00:31:51",
+          "arrival_time": "07:56:10",
+          "exit_time": "18:01:15"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "08:38:19",
+          "out_of_institution_hours": "00:30:48",
+          "arrival_time": "07:57:37",
+          "exit_time": "17:06:44"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "08:24:30",
+          "out_of_institution_hours": "01:06:32",
+          "arrival_time": "07:50:44",
+          "exit_time": "17:21:46"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "07:02:51",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:03:09",
+          "exit_time": "17:06:00"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "03:10:12",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:52:33",
+          "exit_time": "12:02:45"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1026565187,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "08:50:17",
+          "out_of_institution_hours": "00:31:33",
+          "arrival_time": "07:46:15",
+          "exit_time": "17:08:05"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "05:27:33",
+          "out_of_institution_hours": "00:24:04",
+          "arrival_time": "07:10:59",
+          "exit_time": "13:02:36"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "09:06:37",
+          "out_of_institution_hours": "01:05:46",
+          "arrival_time": "08:05:15",
+          "exit_time": "18:17:38"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "04:30:17",
+          "out_of_institution_hours": "05:30:38",
+          "arrival_time": "08:05:37",
+          "exit_time": "18:06:32"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "09:34:42",
+          "out_of_institution_hours": "00:35:29",
+          "arrival_time": "08:07:14",
+          "exit_time": "18:17:25"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "10:16:22",
+          "out_of_institution_hours": "00:20:03",
+          "arrival_time": "07:44:03",
+          "exit_time": "18:20:28"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "09:26:46",
+          "out_of_institution_hours": "00:57:06",
+          "arrival_time": "07:49:53",
+          "exit_time": "18:13:45"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:12:00",
+          "out_of_institution_hours": "01:19:30",
+          "arrival_time": "07:35:30",
+          "exit_time": "18:07:00"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "08:50:33",
+          "out_of_institution_hours": "01:31:31",
+          "arrival_time": "07:46:56",
+          "exit_time": "18:09:00"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "09:46:34",
+          "out_of_institution_hours": "00:55:49",
+          "arrival_time": "07:56:07",
+          "exit_time": "18:38:30"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "08:13:15",
+          "out_of_institution_hours": "00:57:56",
+          "arrival_time": "07:55:44",
+          "exit_time": "17:06:55"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "04:58:32",
+          "out_of_institution_hours": "00:23:11",
+          "arrival_time": "07:09:24",
+          "exit_time": "12:31:07"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "06:02:05",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "12:15:10",
+          "exit_time": "18:17:15"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:12:35",
+          "out_of_institution_hours": "00:59:53",
+          "arrival_time": "07:50:42",
+          "exit_time": "17:03:10"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "09:14:16",
+          "out_of_institution_hours": "01:05:09",
+          "arrival_time": "07:54:24",
+          "exit_time": "18:13:49"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "05:05:33",
+          "out_of_institution_hours": "00:15:23",
+          "arrival_time": "08:03:55",
+          "exit_time": "13:24:51"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "08:02:38",
+          "out_of_institution_hours": "01:05:10",
+          "arrival_time": "08:05:44",
+          "exit_time": "17:13:32"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "07:40:43",
+          "out_of_institution_hours": "01:36:04",
+          "arrival_time": "07:55:44",
+          "exit_time": "17:12:31"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "08:24:52",
+          "out_of_institution_hours": "00:52:50",
+          "arrival_time": "07:54:32",
+          "exit_time": "17:12:14"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "10:00:20",
+          "out_of_institution_hours": "00:23:58",
+          "arrival_time": "08:01:02",
+          "exit_time": "18:25:20"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "07:49:25",
+          "out_of_institution_hours": "01:11:14",
+          "arrival_time": "07:59:50",
+          "exit_time": "17:00:29"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "04:37:51",
+          "out_of_institution_hours": "00:24:43",
+          "arrival_time": "07:10:05",
+          "exit_time": "12:12:39"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1028783867,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "-1:59:46",
+          "out_of_institution_hours": "00:00:07",
+          "arrival_time": "12:50:34",
+          "exit_time": "12:50:27"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "05:25:55",
+          "out_of_institution_hours": "00:41:38",
+          "arrival_time": "10:09:29",
+          "exit_time": "16:17:02"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1030608503,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "07:08:02",
+          "out_of_institution_hours": "01:37:12",
+          "arrival_time": "09:40:41",
+          "exit_time": "18:25:55"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "09:19:56",
+          "out_of_institution_hours": "01:50:34",
+          "arrival_time": "07:19:50",
+          "exit_time": "18:30:20"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1030675768,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "18:31:10"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "04:43:53",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:41:56",
+          "exit_time": "18:25:49"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "04:40:03",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "14:07:20",
+          "exit_time": "18:47:23"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1034279002,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "WEDNESDAY 13": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "11:30:52"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1034398393,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "SATURDAY 9": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:27:47",
+          "exit_time": null
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "09:32:04"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "02:15:53",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:29:50",
+          "exit_time": "09:45:43"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "02:24:07",
+          "out_of_institution_hours": "07:33:14",
+          "arrival_time": "07:30:58",
+          "exit_time": "17:28:19"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1044932852,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "20:17:18"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "01:22:13",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "19:44:21",
+          "exit_time": "21:06:34"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:47:09",
+          "exit_time": null
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "02:57:04",
+          "out_of_institution_hours": "00:27:39",
+          "arrival_time": "14:48:18",
+          "exit_time": "18:13:01"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "02:58:08",
+          "out_of_institution_hours": "00:13:24",
+          "arrival_time": "18:14:49",
+          "exit_time": "21:26:21"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "01:50:09",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:27:00",
+          "exit_time": "20:17:09"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "03:03:33",
+          "out_of_institution_hours": "00:11:49",
+          "arrival_time": "18:01:23",
+          "exit_time": "21:16:45"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "03:39:05",
+          "out_of_institution_hours": "00:02:42",
+          "arrival_time": "14:36:36",
+          "exit_time": "18:18:23"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1069740008,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "SATURDAY 9": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:25:47",
+          "exit_time": null
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "12:14:53"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1071162893,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "FRIDAY 22": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "19:11:35"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "07:37:28",
+          "out_of_institution_hours": "01:56:18",
+          "arrival_time": "08:52:08",
+          "exit_time": "18:25:54"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "09:24:39",
+          "out_of_institution_hours": "01:50:51",
+          "arrival_time": "07:14:43",
+          "exit_time": "18:30:13"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1071170908,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:17:28",
+          "exit_time": null
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "01:23:11",
+          "out_of_institution_hours": "00:18:15",
+          "arrival_time": "19:04:55",
+          "exit_time": "20:46:21"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "02:27:50",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:21:20",
+          "exit_time": "20:49:10"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "03:04:59",
+          "out_of_institution_hours": "00:08:21",
+          "arrival_time": "18:24:16",
+          "exit_time": "21:37:36"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "03:13:59",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:23:18",
+          "exit_time": "21:37:17"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "03:28:22",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:18:53",
+          "exit_time": "21:47:15"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "02:54:32",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:21:50",
+          "exit_time": "21:16:22"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "02:10:04",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "18:15:56",
+          "exit_time": "20:26:00"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1074189950,
+    "semanas": {
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "11:40:26",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:48:03",
+          "exit_time": "18:28:29"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1077483654,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "FRIDAY 8": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": null,
+          "exit_time": "19:16:39"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "03:28:12",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:45:47",
+          "exit_time": "14:13:59"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "09:21:27",
+          "out_of_institution_hours": "00:01:29",
+          "arrival_time": "08:49:02",
+          "exit_time": "18:11:58"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "08:33:41",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:38:34",
+          "exit_time": "18:12:15"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "08:14:33",
+          "out_of_institution_hours": "00:01:34",
+          "arrival_time": "09:43:31",
+          "exit_time": "17:59:38"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "09:16:40",
+          "out_of_institution_hours": "00:01:52",
+          "arrival_time": "08:46:03",
+          "exit_time": "18:04:35"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "09:36:18",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:39:02",
+          "exit_time": "18:15:20"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "06:41:26",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:35:32",
+          "exit_time": "13:16:58"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "WEDNESDAY 20": {
+          "total_worked_hours": "09:11:46",
+          "out_of_institution_hours": "00:00:30",
+          "arrival_time": "08:48:23",
+          "exit_time": "18:00:39"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "08:58:38",
+          "out_of_institution_hours": "00:18:42",
+          "arrival_time": "08:43:59",
+          "exit_time": "18:01:19"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "07:22:58",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:31:15",
+          "exit_time": "17:54:13"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "06:40:45",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "06:34:26",
+          "exit_time": "13:15:11"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "09:38:54",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:40:17",
+          "exit_time": "18:19:11"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "08:57:20",
+          "out_of_institution_hours": "00:07:20",
+          "arrival_time": "08:46:49",
+          "exit_time": "17:51:29"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "09:13:58",
+          "out_of_institution_hours": "00:06:13",
+          "arrival_time": "08:38:24",
+          "exit_time": "17:58:35"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "09:20:52",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:48:54",
+          "exit_time": "18:09:46"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "08:35:42",
+          "out_of_institution_hours": "00:01:40",
+          "arrival_time": "09:30:22",
+          "exit_time": "18:07:44"
+        },
+        "SATURDAY 30": {
+          "total_worked_hours": "06:58:58",
+          "out_of_institution_hours": "02:50:15",
+          "arrival_time": "06:46:00",
+          "exit_time": "16:35:13"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1088340589,
+    "semanas": {
+      "2025/07/28 - 2025/08/03": {
+        "FRIDAY 1": {
+          "total_worked_hours": "08:11:09",
+          "out_of_institution_hours": "02:25:22",
+          "arrival_time": "09:03:42",
+          "exit_time": "19:40:13"
+        },
+        "SATURDAY 2": {
+          "total_worked_hours": "04:38:27",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "07:57:41",
+          "exit_time": "12:36:08"
+        }
+      },
+      "2025/08/04 - 2025/08/10": {
+        "MONDAY 4": {
+          "total_worked_hours": "11:10:55",
+          "out_of_institution_hours": "00:42:54",
+          "arrival_time": "09:01:59",
+          "exit_time": "20:55:48"
+        },
+        "TUESDAY 5": {
+          "total_worked_hours": "09:46:40",
+          "out_of_institution_hours": "01:13:37",
+          "arrival_time": "08:55:58",
+          "exit_time": "19:56:15"
+        },
+        "WEDNESDAY 6": {
+          "total_worked_hours": "09:43:09",
+          "out_of_institution_hours": "00:35:23",
+          "arrival_time": "08:57:55",
+          "exit_time": "19:16:27"
+        },
+        "FRIDAY 8": {
+          "total_worked_hours": "10:39:23",
+          "out_of_institution_hours": "01:04:21",
+          "arrival_time": "08:53:11",
+          "exit_time": "20:36:55"
+        },
+        "SATURDAY 9": {
+          "total_worked_hours": "06:18:09",
+          "out_of_institution_hours": "01:38:55",
+          "arrival_time": "06:56:39",
+          "exit_time": "14:53:43"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "MONDAY 11": {
+          "total_worked_hours": "09:01:57",
+          "out_of_institution_hours": "01:00:10",
+          "arrival_time": "09:03:58",
+          "exit_time": "19:06:05"
+        },
+        "TUESDAY 12": {
+          "total_worked_hours": "09:50:40",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "08:58:11",
+          "exit_time": "18:48:51"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "09:25:30",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:01:32",
+          "exit_time": "18:27:02"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "10:17:13",
+          "out_of_institution_hours": "00:45:48",
+          "arrival_time": "09:04:34",
+          "exit_time": "20:07:35"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "09:47:26",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:01:10",
+          "exit_time": "18:48:36"
+        },
+        "SATURDAY 16": {
+          "total_worked_hours": "04:25:17",
+          "out_of_institution_hours": "02:33:35",
+          "arrival_time": "06:57:25",
+          "exit_time": "13:56:17"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "09:21:19",
+          "out_of_institution_hours": "00:36:34",
+          "arrival_time": "09:14:24",
+          "exit_time": "19:12:17"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "08:13:00",
+          "out_of_institution_hours": "00:50:27",
+          "arrival_time": "09:02:00",
+          "exit_time": "18:05:27"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "10:23:39",
+          "out_of_institution_hours": "00:17:17",
+          "arrival_time": "09:02:33",
+          "exit_time": "19:43:29"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "08:59:17",
+          "out_of_institution_hours": "00:30:37",
+          "arrival_time": "09:48:58",
+          "exit_time": "19:18:52"
+        },
+        "SATURDAY 23": {
+          "total_worked_hours": "05:07:01",
+          "out_of_institution_hours": "00:08:23",
+          "arrival_time": "07:07:27",
+          "exit_time": "12:22:51"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "10:42:45",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:01:32",
+          "exit_time": "19:44:17"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "09:13:37",
+          "out_of_institution_hours": "00:31:48",
+          "arrival_time": "09:01:31",
+          "exit_time": "18:46:56"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "08:57:27",
+          "out_of_institution_hours": "01:05:34",
+          "arrival_time": "09:00:37",
+          "exit_time": "19:03:38"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "09:44:30",
+          "out_of_institution_hours": "00:28:33",
+          "arrival_time": "08:59:37",
+          "exit_time": "19:12:40"
+        },
+        "FRIDAY 29": {
+          "total_worked_hours": "09:26:44",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "09:01:52",
+          "exit_time": "18:28:36"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1110445752,
+    "semanas": {
+      "2025/08/04 - 2025/08/10": {
+        "TUESDAY 5": {
+          "total_worked_hours": "02:51:36",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "16:34:32",
+          "exit_time": "19:26:08"
+        }
+      },
+      "2025/08/11 - 2025/08/17": {
+        "WEDNESDAY 13": {
+          "total_worked_hours": "",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "13:58:35",
+          "exit_time": null
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1110485987,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "05:24:22",
+          "out_of_institution_hours": "00:41:24",
+          "arrival_time": "10:11:07",
+          "exit_time": "16:16:53"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "02:10:02",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "10:32:30",
+          "exit_time": "12:42:32"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1116779725,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "TUESDAY 12": {
+          "total_worked_hours": "03:26:44",
+          "out_of_institution_hours": "00:13:20",
+          "arrival_time": "17:42:33",
+          "exit_time": "21:22:37"
+        },
+        "WEDNESDAY 13": {
+          "total_worked_hours": "02:51:09",
+          "out_of_institution_hours": "00:35:16",
+          "arrival_time": "17:37:14",
+          "exit_time": "21:03:39"
+        },
+        "THURSDAY 14": {
+          "total_worked_hours": "03:31:42",
+          "out_of_institution_hours": "00:21:34",
+          "arrival_time": "17:44:26",
+          "exit_time": "21:37:42"
+        },
+        "FRIDAY 15": {
+          "total_worked_hours": "00:51:01",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:24:38",
+          "exit_time": "21:15:39"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "TUESDAY 19": {
+          "total_worked_hours": "01:47:46",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:00:02",
+          "exit_time": "21:47:48"
+        },
+        "WEDNESDAY 20": {
+          "total_worked_hours": "01:39:31",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "20:01:51",
+          "exit_time": "21:41:22"
+        },
+        "THURSDAY 21": {
+          "total_worked_hours": "01:28:58",
+          "out_of_institution_hours": "00:41:52",
+          "arrival_time": "19:42:50",
+          "exit_time": "21:53:40"
+        },
+        "FRIDAY 22": {
+          "total_worked_hours": "00:30:19",
+          "out_of_institution_hours": "00:00:00",
+          "arrival_time": "19:37:39",
+          "exit_time": "20:07:58"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "MONDAY 25": {
+          "total_worked_hours": "03:14:08",
+          "out_of_institution_hours": "00:16:40",
+          "arrival_time": "18:15:57",
+          "exit_time": "21:46:45"
+        },
+        "TUESDAY 26": {
+          "total_worked_hours": "03:39:38",
+          "out_of_institution_hours": "00:17:05",
+          "arrival_time": "17:42:47",
+          "exit_time": "21:39:30"
+        },
+        "WEDNESDAY 27": {
+          "total_worked_hours": "03:07:58",
+          "out_of_institution_hours": "00:32:02",
+          "arrival_time": "18:00:41",
+          "exit_time": "21:40:41"
+        },
+        "THURSDAY 28": {
+          "total_worked_hours": "01:25:01",
+          "out_of_institution_hours": "00:30:03",
+          "arrival_time": "19:37:20",
+          "exit_time": "21:32:24"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1124077151,
+    "semanas": {
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "04:48:21",
+          "out_of_institution_hours": "00:14:10",
+          "arrival_time": "13:17:38",
+          "exit_time": "18:20:09"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "10:10:15",
+          "out_of_institution_hours": "00:49:26",
+          "arrival_time": "07:05:55",
+          "exit_time": "18:05:36"
+        }
+      }
+    }
+  },
+  {
+    "user_id": 1192893050,
+    "semanas": {
+      "2025/08/11 - 2025/08/17": {
+        "SATURDAY 16": {
+          "total_worked_hours": "00:00:01",
+          "out_of_institution_hours": "00:00:06",
+          "arrival_time": "18:10:56",
+          "exit_time": "18:11:03"
+        }
+      },
+      "2025/08/18 - 2025/08/24": {
+        "SATURDAY 23": {
+          "total_worked_hours": "08:02:59",
+          "out_of_institution_hours": "02:23:46",
+          "arrival_time": "07:42:21",
+          "exit_time": "18:09:06"
+        }
+      },
+      "2025/08/25 - 2025/08/31": {
+        "SATURDAY 30": {
+          "total_worked_hours": "04:34:26",
+          "out_of_institution_hours": "01:19:48",
+          "arrival_time": "12:35:42",
+          "exit_time": "18:29:56"
+        }
+      }
+    }
+  }
+]

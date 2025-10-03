@@ -1,0 +1,19 @@
+{
+  "rol": {
+    "id": 17,
+    "rol": "ADMINISTRADORA PLATAFORMA LMS"
+  },
+  "detalle": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/17",
+    "status": 200,
+    "json": {
+      "id": 17,
+      "rol": "ADMINISTRADORA PLATAFORMA LMS"
+    }
+  },
+  "permisos": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/17/permisos",
+    "status": 404,
+    "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/roles/17/permisos</pre>\n</body>\n</html>\n"
+  }
+}

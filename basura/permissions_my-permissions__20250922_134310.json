@@ -1,0 +1,197 @@
+{
+  "myPermissions": [],
+  "allPermissions": [
+    {
+      "id": 1,
+      "user_id": 43,
+      "type_permission_id": 16,
+      "reason": "Test",
+      "start_date_time": "2025-09-13T18:00:00.000Z",
+      "end_date_time": "2025-09-13T19:00:00.000Z",
+      "observations_boss": "N/A",
+      "observations_admin": "Test",
+      "user_signature_image": "signatures/1077483654/2025-09-12/1077483654-Signature.png",
+      "boss_signature_image": "signatures/79799041/2025-09-12/79799041-BossSignature.png",
+      "admin_signature_image": "signatures/1049615574/2025-09-15/1049615574-AdminSignature.png",
+      "deduct_from_payroll": "N/A",
+      "status": "Rechazado",
+      "access_token": "c861e70c-51f6-4d27-9de5-5e390dbe44d0",
+      "created_at": "2025-09-12T19:07:43.000Z",
+      "updated_at": "2025-09-16T16:19:49.000Z",
+      "typePermission": {
+        "id": 16,
+        "type": "LR - Licencia día de graduación",
+        "description": "Un día remunerado por grado académico."
+      },
+      "annexes": [],
+      "timeReposition": [],
+      "user": {
+        "id": 43,
+        "number_id": "1077483654",
+        "first_name": "JOSÉ GREGORIO",
+        "last_name": "TURIZO TURIZO",
+        "supervisor_id": null,
+        "area_id": 5,
+        "supervisor": null,
+        "area": {
+          "id": 5,
+          "area": "DIRECCION DE TECNOLOGIA",
+          "areaChief": {
+            "id": 5,
+            "first_name": "JOSE NICOLAI",
+            "last_name": "CARDENAS PULIDO"
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "user_id": 43,
+      "type_permission_id": 15,
+      "reason": "trest",
+      "start_date_time": "2025-09-17T19:00:00.000Z",
+      "end_date_time": "2025-09-17T20:00:00.000Z",
+      "observations_boss": "Test",
+      "observations_admin": "N/A",
+      "user_signature_image": "signatures/1077483654/2025-09-16/1077483654-Signature.png",
+      "boss_signature_image": "signatures/79799041/2025-09-16/79799041-BossSignature.png",
+      "admin_signature_image": null,
+      "deduct_from_payroll": "N/A",
+      "status": "Rechazado",
+      "access_token": "50cd9495-2324-4523-ac9f-192b8917142a",
+      "created_at": "2025-09-16T20:58:44.000Z",
+      "updated_at": "2025-09-16T22:02:07.000Z",
+      "typePermission": {
+        "id": 15,
+        "type": "LR - Licencia medio día cumpleaños",
+        "description": "Medio día remunerado por cumpleaños en días hábiles."
+      },
+      "annexes": [
+        {
+          "id": 1,
+          "permissions_id": 2,
+          "file_name": "1.jpeg",
+          "file_path": "annexes/1077483654/2025-09-16/1.jpeg",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "timeReposition": [
+        {
+          "id": 1,
+          "permission_id": 2,
+          "date": "2025-09-18",
+          "start_time": "14:00:00",
+          "end_time": "15:00:00",
+          "hours": "1.00",
+          "activity": "Test",
+          "status": "Aprobado",
+          "evidence": " Realizado"
+        }
+      ],
+      "user": {
+        "id": 43,
+        "number_id": "1077483654",
+        "first_name": "JOSÉ GREGORIO",
+        "last_name": "TURIZO TURIZO",
+        "supervisor_id": null,
+        "area_id": 5,
+        "supervisor": null,
+        "area": {
+          "id": 5,
+          "area": "DIRECCION DE TECNOLOGIA",
+          "areaChief": {
+            "id": 5,
+            "first_name": "JOSE NICOLAI",
+            "last_name": "CARDENAS PULIDO"
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "user_id": 43,
+      "type_permission_id": 12,
+      "reason": "test",
+      "start_date_time": "2025-09-19T19:00:00.000Z",
+      "end_date_time": "2025-09-19T20:00:00.000Z",
+      "observations_boss": "Test",
+      "observations_admin": "N/A",
+      "user_signature_image": "signatures/1077483654/2025-09-16/1077483654-Signature.png",
+      "boss_signature_image": null,
+      "admin_signature_image": null,
+      "deduct_from_payroll": "N/A",
+      "status": "Rechazado",
+      "access_token": "670d9c18-d1d1-43ad-9544-e30601bbf705",
+      "created_at": "2025-09-16T21:06:57.000Z",
+      "updated_at": "2025-09-16T21:09:12.000Z",
+      "typePermission": {
+        "id": 12,
+        "type": "LR - Licencia paternidad",
+        "description": "Ocho días hábiles remunerados al padre."
+      },
+      "annexes": [],
+      "timeReposition": [],
+      "user": {
+        "id": 43,
+        "number_id": "1077483654",
+        "first_name": "JOSÉ GREGORIO",
+        "last_name": "TURIZO TURIZO",
+        "supervisor_id": null,
+        "area_id": 5,
+        "supervisor": null,
+        "area": {
+          "id": 5,
+          "area": "DIRECCION DE TECNOLOGIA",
+          "areaChief": {
+            "id": 5,
+            "first_name": "JOSE NICOLAI",
+            "last_name": "CARDENAS PULIDO"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "user_id": 43,
+      "type_permission_id": 19,
+      "reason": "Test",
+      "start_date_time": "2025-09-18T21:00:00.000Z",
+      "end_date_time": "2025-09-18T22:00:00.000Z",
+      "observations_boss": "N/A",
+      "observations_admin": "Test",
+      "user_signature_image": "signatures/1077483654/2025-09-16/1077483654-Signature.png",
+      "boss_signature_image": "signatures/79799041/2025-09-16/79799041-BossSignature.png",
+      "admin_signature_image": "signatures/1049615574/2025-09-16/1049615574-AdminSignature.png",
+      "deduct_from_payroll": "No",
+      "status": "Aprobado",
+      "access_token": "caa5bbce-16cd-4bb8-aea8-c677797f8e87",
+      "created_at": "2025-09-16T21:10:00.000Z",
+      "updated_at": "2025-09-16T22:01:55.000Z",
+      "typePermission": {
+        "id": 19,
+        "type": "LNR - Licencia asuntos familiares",
+        "description": "Ausencia por viajes, celebraciones o acompañamiento familiar no grave. No remunerada."
+      },
+      "annexes": [],
+      "timeReposition": [],
+      "user": {
+        "id": 43,
+        "number_id": "1077483654",
+        "first_name": "JOSÉ GREGORIO",
+        "last_name": "TURIZO TURIZO",
+        "supervisor_id": null,
+        "area_id": 5,
+        "supervisor": null,
+        "area": {
+          "id": 5,
+          "area": "DIRECCION DE TECNOLOGIA",
+          "areaChief": {
+            "id": 5,
+            "first_name": "JOSE NICOLAI",
+            "last_name": "CARDENAS PULIDO"
+          }
+        }
+      }
+    }
+  ]
+}

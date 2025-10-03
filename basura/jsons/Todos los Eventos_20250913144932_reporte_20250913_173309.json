@@ -1,0 +1,4106 @@
+[
+    {
+        "user_id": 1019091146,
+        "apellido": "Aguilar Rodriguez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:58:07",
+        "exit_time": "20:08:18",
+        "total_worked_hours": "10:10:11",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1019091146,
+        "apellido": "Aguilar Rodriguez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:24:14",
+        "exit_time": "16:32:16",
+        "total_worked_hours": "08:27:56",
+        "out_of_institution_hours": "00:40:06"
+    },
+    {
+        "user_id": 1019091146,
+        "apellido": "Aguilar Rodriguez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:36:47",
+        "exit_time": "20:16:37",
+        "total_worked_hours": "10:02:21",
+        "out_of_institution_hours": "00:37:29"
+    },
+    {
+        "user_id": 1019091146,
+        "apellido": "Aguilar Rodriguez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:24:54",
+        "exit_time": "12:34:57",
+        "total_worked_hours": "03:24:48",
+        "out_of_institution_hours": "01:45:15"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:09:43",
+        "exit_time": "17:19:18",
+        "total_worked_hours": "08:24:43",
+        "out_of_institution_hours": "00:44:52"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:05:40",
+        "exit_time": "19:27:34",
+        "total_worked_hours": "10:48:04",
+        "out_of_institution_hours": "00:33:50"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:53:54",
+        "exit_time": "12:04:54",
+        "total_worked_hours": "03:11:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:59:37",
+        "exit_time": "19:25:45",
+        "total_worked_hours": "10:36:21",
+        "out_of_institution_hours": "00:49:47"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:29:53",
+        "exit_time": "22:24:41",
+        "total_worked_hours": "13:29:01",
+        "out_of_institution_hours": "00:25:47"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:07:41",
+        "exit_time": "22:21:44",
+        "total_worked_hours": "12:40:49",
+        "out_of_institution_hours": "01:33:14"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:03:24",
+        "exit_time": "19:00:48",
+        "total_worked_hours": "10:25:43",
+        "out_of_institution_hours": "00:31:41"
+    },
+    {
+        "user_id": 1105305442,
+        "apellido": "Amaya Serrano",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:59:11",
+        "exit_time": "17:39:29",
+        "total_worked_hours": "09:06:08",
+        "out_of_institution_hours": "00:34:10"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:06:00",
+        "exit_time": "19:36:40",
+        "total_worked_hours": "09:51:39",
+        "out_of_institution_hours": "00:39:01"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:46:50",
+        "exit_time": "18:29:37",
+        "total_worked_hours": "10:42:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "10:03:58",
+        "exit_time": "19:24:27",
+        "total_worked_hours": "08:29:03",
+        "out_of_institution_hours": "00:51:26"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:11:52",
+        "exit_time": "19:11:08",
+        "total_worked_hours": "09:49:13",
+        "out_of_institution_hours": "00:10:03"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "10:01:50",
+        "exit_time": "19:06:16",
+        "total_worked_hours": "08:30:54",
+        "out_of_institution_hours": "00:33:32"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "10:03:16",
+        "exit_time": "19:01:09",
+        "total_worked_hours": "08:36:00",
+        "out_of_institution_hours": "00:21:53"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:49:11",
+        "exit_time": "19:03:57",
+        "total_worked_hours": "07:59:56",
+        "out_of_institution_hours": "01:14:50"
+    },
+    {
+        "user_id": 53128839,
+        "apellido": "Angulo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:57:18",
+        "exit_time": "12:05:27",
+        "total_worked_hours": "03:08:09",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "18:26:02",
+        "exit_time": "19:55:16",
+        "total_worked_hours": "01:29:14",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "18:29:23",
+        "exit_time": "20:30:00",
+        "total_worked_hours": "02:00:37",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:12:19",
+        "exit_time": "18:05:40",
+        "total_worked_hours": "03:53:21",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:34:03",
+        "exit_time": "19:56:56",
+        "total_worked_hours": "01:22:53",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:43:52",
+        "exit_time": "19:58:31",
+        "total_worked_hours": "01:14:39",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80821427,
+        "apellido": "Aparicio Castillo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:17:11",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1003916268,
+        "apellido": "Arevalo Lopez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "19:31:21",
+        "exit_time": "21:04:43",
+        "total_worked_hours": "01:33:22",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1003916268,
+        "apellido": "Arevalo Lopez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "16:19:06",
+        "exit_time": "18:12:21",
+        "total_worked_hours": "01:53:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1003916268,
+        "apellido": "Arevalo Lopez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "19:19:03",
+        "exit_time": "21:07:22",
+        "total_worked_hours": "01:48:19",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1003916268,
+        "apellido": "Arevalo Lopez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:57:05",
+        "exit_time": "20:56:19",
+        "total_worked_hours": "01:38:55",
+        "out_of_institution_hours": "00:20:19"
+    },
+    {
+        "user_id": 1016052981,
+        "apellido": "Ayala Prieto",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "11:49:42",
+        "exit_time": "11:53:20",
+        "total_worked_hours": "00:03:38",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1016052981,
+        "apellido": "Ayala Prieto",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:59:51",
+        "exit_time": "10:05:40",
+        "total_worked_hours": "00:05:49",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:13:35",
+        "exit_time": "17:51:31",
+        "total_worked_hours": "07:10:40",
+        "out_of_institution_hours": "01:27:16"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:32:19",
+        "exit_time": "18:08:48",
+        "total_worked_hours": "10:36:29",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:15:51",
+        "exit_time": "17:48:58",
+        "total_worked_hours": "08:33:07",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:41:43",
+        "exit_time": "17:56:10",
+        "total_worked_hours": "08:53:31",
+        "out_of_institution_hours": "00:20:56"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:41:43",
+        "exit_time": "17:59:03",
+        "total_worked_hours": "09:03:08",
+        "out_of_institution_hours": "00:14:12"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:04:26",
+        "exit_time": "17:58:48",
+        "total_worked_hours": "05:58:06",
+        "out_of_institution_hours": "02:56:16"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:43:38",
+        "exit_time": "18:09:07",
+        "total_worked_hours": "09:25:29",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52788780,
+        "apellido": "Baez Lòpez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:16:32",
+        "exit_time": "12:45:47",
+        "total_worked_hours": "04:29:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:10:24",
+        "exit_time": "18:16:04",
+        "total_worked_hours": "08:33:29",
+        "out_of_institution_hours": "00:32:11"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:04:09",
+        "exit_time": "18:59:24",
+        "total_worked_hours": "09:24:06",
+        "out_of_institution_hours": "00:31:09"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:15:53",
+        "exit_time": "12:50:34",
+        "total_worked_hours": "04:39:34",
+        "out_of_institution_hours": "00:55:07"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:09:31",
+        "exit_time": "21:00:14",
+        "total_worked_hours": "11:14:17",
+        "out_of_institution_hours": "00:36:26"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:02:45",
+        "exit_time": "19:01:06",
+        "total_worked_hours": "08:51:18",
+        "out_of_institution_hours": "01:07:03"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:18:58",
+        "exit_time": "21:09:30",
+        "total_worked_hours": "10:52:07",
+        "out_of_institution_hours": "00:58:25"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:12:39",
+        "exit_time": "19:33:38",
+        "total_worked_hours": "09:17:01",
+        "out_of_institution_hours": "01:03:58"
+    },
+    {
+        "user_id": 52991823,
+        "apellido": "Barreto Sanclemente",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:53:16",
+        "exit_time": "18:58:17",
+        "total_worked_hours": "08:50:02",
+        "out_of_institution_hours": "01:14:59"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "17:58:50",
+        "exit_time": "21:45:18",
+        "total_worked_hours": "03:46:28",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "16:53:15",
+        "exit_time": "21:44:29",
+        "total_worked_hours": "04:51:14",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:24:13",
+        "exit_time": "17:03:35",
+        "total_worked_hours": "08:48:53",
+        "out_of_institution_hours": "00:50:29"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "18:17:59",
+        "exit_time": "21:42:17",
+        "total_worked_hours": "03:24:18",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:17:18",
+        "exit_time": "20:19:25",
+        "total_worked_hours": "02:02:07",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79838527,
+        "apellido": "Bello Zamora",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "17:38:27",
+        "exit_time": "20:13:56",
+        "total_worked_hours": "02:35:18",
+        "out_of_institution_hours": "00:00:11"
+    },
+    {
+        "user_id": 80016388,
+        "apellido": "Benito Borda",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "19:29:32",
+        "exit_time": "21:25:48",
+        "total_worked_hours": "01:56:16",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80016388,
+        "apellido": "Benito Borda",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "13:56:30",
+        "exit_time": "16:00:52",
+        "total_worked_hours": "02:04:22",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80016388,
+        "apellido": "Benito Borda",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "19:34:47",
+        "exit_time": "21:17:24",
+        "total_worked_hours": "01:42:37",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80016388,
+        "apellido": "Benito Borda",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "13:55:54",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1073689133,
+        "apellido": "Bermudez Mayorga",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:16:46",
+        "exit_time": "13:54:07",
+        "total_worked_hours": "06:37:21",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1073689133,
+        "apellido": "Bermudez Mayorga",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:03:55",
+        "exit_time": "12:07:58",
+        "total_worked_hours": "05:04:03",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "10:12:47",
+        "exit_time": "17:01:01",
+        "total_worked_hours": "06:20:55",
+        "out_of_institution_hours": "00:27:19"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "06:04:13",
+        "exit_time": "18:13:16",
+        "total_worked_hours": "11:43:00",
+        "out_of_institution_hours": "00:26:03"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "06:52:49",
+        "exit_time": "17:01:50",
+        "total_worked_hours": "10:04:05",
+        "out_of_institution_hours": "00:04:56"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "06:49:28",
+        "exit_time": "17:05:42",
+        "total_worked_hours": "09:42:46",
+        "out_of_institution_hours": "00:33:28"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "06:50:05",
+        "exit_time": "16:58:42",
+        "total_worked_hours": "09:30:41",
+        "out_of_institution_hours": "00:37:56"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "06:52:38",
+        "exit_time": "17:00:01",
+        "total_worked_hours": "09:37:11",
+        "out_of_institution_hours": "00:30:12"
+    },
+    {
+        "user_id": 19451263,
+        "apellido": "Blanco Sinisterra",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:41:00",
+        "exit_time": "16:57:34",
+        "total_worked_hours": "08:19:51",
+        "out_of_institution_hours": "00:56:43"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "10:32:56",
+        "exit_time": "18:59:06",
+        "total_worked_hours": "08:26:10",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:04:54",
+        "exit_time": "17:08:07",
+        "total_worked_hours": "08:03:13",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "10:17:01",
+        "exit_time": "19:30:32",
+        "total_worked_hours": "09:13:31",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "10:18:09",
+        "exit_time": "19:35:08",
+        "total_worked_hours": "09:16:59",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:37:08",
+        "exit_time": "19:03:54",
+        "total_worked_hours": "09:26:46",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "10:59:13",
+        "exit_time": "18:58:44",
+        "total_worked_hours": "07:59:31",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:43:24",
+        "exit_time": "19:05:39",
+        "total_worked_hours": "08:22:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1066752805,
+        "apellido": "Bohorquez Blanco",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:45:47",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 51639564,
+        "apellido": "Bustos Sierra",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:08:59",
+        "exit_time": "14:45:05",
+        "total_worked_hours": "06:10:26",
+        "out_of_institution_hours": "01:25:40"
+    },
+    {
+        "user_id": 51639564,
+        "apellido": "Bustos Sierra",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:06:55",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:00:42",
+        "exit_time": "17:04:46",
+        "total_worked_hours": "10:04:04",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:05:07",
+        "exit_time": "18:15:12",
+        "total_worked_hours": "11:10:05",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "06:56:43",
+        "exit_time": "17:08:51",
+        "total_worked_hours": "10:12:08",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "06:55:33",
+        "exit_time": "17:07:12",
+        "total_worked_hours": "10:11:39",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:10:57",
+        "exit_time": "17:17:13",
+        "total_worked_hours": "10:01:02",
+        "out_of_institution_hours": "00:05:14"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "06:57:13",
+        "exit_time": "18:23:18",
+        "total_worked_hours": "11:16:38",
+        "out_of_institution_hours": "00:09:27"
+    },
+    {
+        "user_id": 79799041,
+        "apellido": "CARDENAS PULIDO",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:03:33",
+        "exit_time": "17:49:12",
+        "total_worked_hours": "10:45:39",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:06:01",
+        "exit_time": "16:38:12",
+        "total_worked_hours": "07:32:11",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:53:36",
+        "exit_time": "18:11:51",
+        "total_worked_hours": "10:18:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:13:54",
+        "exit_time": "16:55:07",
+        "total_worked_hours": "07:41:13",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:19:56",
+        "exit_time": "16:00:38",
+        "total_worked_hours": "07:40:42",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:25:45",
+        "exit_time": "12:18:07",
+        "total_worked_hours": "03:52:22",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:09:21",
+        "exit_time": "12:36:34",
+        "total_worked_hours": "01:30:55",
+        "out_of_institution_hours": "02:56:18"
+    },
+    {
+        "user_id": 52521811,
+        "apellido": "Camargo Ramírez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "15:52:58",
+        "exit_time": "18:52:32",
+        "total_worked_hours": "01:06:45",
+        "out_of_institution_hours": "01:52:49"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:33:46",
+        "exit_time": "21:05:25",
+        "total_worked_hours": "12:23:44",
+        "out_of_institution_hours": "01:07:55"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:17:33",
+        "exit_time": "21:42:23",
+        "total_worked_hours": "14:17:13",
+        "out_of_institution_hours": "00:07:37"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:02:34",
+        "exit_time": "18:12:32",
+        "total_worked_hours": "08:32:49",
+        "out_of_institution_hours": "00:37:09"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:51:42",
+        "exit_time": "21:37:53",
+        "total_worked_hours": "13:46:11",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:47:40",
+        "exit_time": "22:12:48",
+        "total_worked_hours": "12:41:53",
+        "out_of_institution_hours": "01:43:15"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:45:18",
+        "exit_time": "17:19:13",
+        "total_worked_hours": "09:16:47",
+        "out_of_institution_hours": "00:17:08"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:32:15",
+        "exit_time": "20:44:32",
+        "total_worked_hours": "04:38:00",
+        "out_of_institution_hours": "07:34:17"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:35:21",
+        "exit_time": "19:21:19",
+        "total_worked_hours": "03:04:33",
+        "out_of_institution_hours": "07:41:25"
+    },
+    {
+        "user_id": 1000622537,
+        "apellido": "Cardenas Barrueto",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:37:28",
+        "exit_time": "11:03:44",
+        "total_worked_hours": "01:01:41",
+        "out_of_institution_hours": "00:24:35"
+    },
+    {
+        "user_id": 52960673,
+        "apellido": "Cardona Jimenez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:05:51",
+        "exit_time": "18:04:37",
+        "total_worked_hours": "03:25:49",
+        "out_of_institution_hours": "00:32:57"
+    },
+    {
+        "user_id": 52960673,
+        "apellido": "Cardona Jimenez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:05:27",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:00:44",
+        "exit_time": "18:07:35",
+        "total_worked_hours": "09:06:51",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:07:34",
+        "exit_time": "18:29:40",
+        "total_worked_hours": "09:22:06",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:03:41",
+        "exit_time": "12:05:28",
+        "total_worked_hours": "03:01:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:10:32",
+        "exit_time": "18:13:48",
+        "total_worked_hours": "08:27:58",
+        "out_of_institution_hours": "00:35:18"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:14:55",
+        "exit_time": "18:33:10",
+        "total_worked_hours": "10:07:56",
+        "out_of_institution_hours": "00:10:19"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:01:26",
+        "exit_time": "18:12:01",
+        "total_worked_hours": "09:10:35",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:05:25",
+        "exit_time": "18:34:12",
+        "total_worked_hours": "09:28:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:59:35",
+        "exit_time": "18:05:43",
+        "total_worked_hours": "08:22:52",
+        "out_of_institution_hours": "00:43:16"
+    },
+    {
+        "user_id": 1001181734,
+        "apellido": "Carrillo Pote",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:58:10",
+        "exit_time": "12:16:46",
+        "total_worked_hours": "03:18:36",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "18:24:15",
+        "exit_time": "21:23:24",
+        "total_worked_hours": "02:42:45",
+        "out_of_institution_hours": "00:16:24"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:29:03",
+        "exit_time": "18:03:20",
+        "total_worked_hours": "03:34:17",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "18:20:46",
+        "exit_time": "20:36:07",
+        "total_worked_hours": "02:15:21",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:14:46",
+        "exit_time": "20:25:18",
+        "total_worked_hours": "02:10:32",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:16:36",
+        "exit_time": "20:51:32",
+        "total_worked_hours": "02:34:56",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "19:33:24",
+        "exit_time": "20:31:39",
+        "total_worked_hours": "00:58:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1044932852,
+        "apellido": "Castilla Rossini",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:21:58",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80471072,
+        "apellido": "Chaux Sabogal",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:32:43",
+        "exit_time": "16:08:41",
+        "total_worked_hours": "08:28:43",
+        "out_of_institution_hours": "01:07:15"
+    },
+    {
+        "user_id": 80471072,
+        "apellido": "Chaux Sabogal",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:38:17",
+        "exit_time": "12:25:12",
+        "total_worked_hours": "04:37:02",
+        "out_of_institution_hours": "01:09:53"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "18:22:59",
+        "exit_time": "20:32:23",
+        "total_worked_hours": "02:09:24",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "20:19:56",
+        "exit_time": "21:26:43",
+        "total_worked_hours": "01:06:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:39:18",
+        "exit_time": "21:00:26",
+        "total_worked_hours": "02:21:08",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:28:57",
+        "exit_time": "20:51:28",
+        "total_worked_hours": "02:22:31",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:20:11",
+        "exit_time": "20:32:23",
+        "total_worked_hours": "02:12:12",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071170908,
+        "apellido": "Cifuentes Martinez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "19:23:24",
+        "exit_time": "20:31:31",
+        "total_worked_hours": "01:08:07",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1003579180,
+        "apellido": "Cinfuentes Gutierrez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:10:18",
+        "exit_time": "16:20:23",
+        "total_worked_hours": "07:50:27",
+        "out_of_institution_hours": "00:19:38"
+    },
+    {
+        "user_id": 1003579180,
+        "apellido": "Cinfuentes Gutierrez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:28:03",
+        "exit_time": "14:22:16",
+        "total_worked_hours": "06:11:45",
+        "out_of_institution_hours": "00:42:28"
+    },
+    {
+        "user_id": 1070817173,
+        "apellido": "Correa Barrios",
+        "attendance_date": "2025-09-06",
+        "arrival_time": null,
+        "exit_time": "18:36:04",
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1070817173,
+        "apellido": "Correa Barrios",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:41:23",
+        "exit_time": "12:36:33",
+        "total_worked_hours": "03:55:10",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:57:50",
+        "exit_time": "19:02:04",
+        "total_worked_hours": "08:38:59",
+        "out_of_institution_hours": "00:25:15"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:47:44",
+        "exit_time": "17:02:05",
+        "total_worked_hours": "08:45:35",
+        "out_of_institution_hours": "00:28:46"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:44:22",
+        "exit_time": "10:04:43",
+        "total_worked_hours": "03:20:21",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:45:47",
+        "exit_time": "19:01:47",
+        "total_worked_hours": "09:52:30",
+        "out_of_institution_hours": "00:23:30"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:55:36",
+        "exit_time": "17:02:26",
+        "total_worked_hours": "07:08:26",
+        "out_of_institution_hours": "01:58:24"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:32:41",
+        "exit_time": "19:02:18",
+        "total_worked_hours": "08:58:54",
+        "out_of_institution_hours": "00:30:43"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:39:07",
+        "exit_time": "19:01:26",
+        "total_worked_hours": "08:25:43",
+        "out_of_institution_hours": "00:56:36"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:37:18",
+        "exit_time": "17:04:23",
+        "total_worked_hours": "08:41:02",
+        "out_of_institution_hours": "00:46:03"
+    },
+    {
+        "user_id": 1000623453,
+        "apellido": "Espejo Contreras",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:41:20",
+        "exit_time": "12:01:06",
+        "total_worked_hours": "03:19:46",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 88236238,
+        "apellido": "Espinosa Velasquez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:41:13",
+        "exit_time": "17:37:43",
+        "total_worked_hours": "10:34:23",
+        "out_of_institution_hours": "00:22:07"
+    },
+    {
+        "user_id": 88236238,
+        "apellido": "Espinosa Velasquez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:31:45",
+        "exit_time": "13:33:03",
+        "total_worked_hours": "06:20:24",
+        "out_of_institution_hours": "00:40:54"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:42:12",
+        "exit_time": "18:59:59",
+        "total_worked_hours": "08:47:06",
+        "out_of_institution_hours": "00:30:41"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:57:26",
+        "exit_time": "17:11:03",
+        "total_worked_hours": "09:06:34",
+        "out_of_institution_hours": "00:07:03"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:57:49",
+        "exit_time": "12:03:45",
+        "total_worked_hours": "03:05:56",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:33:13",
+        "exit_time": "17:39:34",
+        "total_worked_hours": "03:47:36",
+        "out_of_institution_hours": "00:18:45"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:23:11",
+        "exit_time": "19:03:11",
+        "total_worked_hours": "08:50:36",
+        "out_of_institution_hours": "00:49:24"
+    },
+    {
+        "user_id": 1021664909,
+        "apellido": "Florez Osorio",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:35:47",
+        "exit_time": "12:05:34",
+        "total_worked_hours": "03:29:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52898190,
+        "apellido": "Franco Romero",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:21:31",
+        "exit_time": "10:17:25",
+        "total_worked_hours": "02:55:54",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52898190,
+        "apellido": "Franco Romero",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:20:12",
+        "exit_time": "12:18:55",
+        "total_worked_hours": "04:58:43",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53123148,
+        "apellido": "Garcia",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "10:34:48",
+        "exit_time": "20:43:45",
+        "total_worked_hours": "08:27:59",
+        "out_of_institution_hours": "01:40:58"
+    },
+    {
+        "user_id": 53123148,
+        "apellido": "Garcia",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:02:26",
+        "exit_time": "18:27:24",
+        "total_worked_hours": "04:51:46",
+        "out_of_institution_hours": "00:33:12"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:14:22",
+        "exit_time": "21:29:52",
+        "total_worked_hours": "10:16:04",
+        "out_of_institution_hours": "01:59:26"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:04:08",
+        "exit_time": "22:25:23",
+        "total_worked_hours": "10:01:24",
+        "out_of_institution_hours": "04:19:51"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:58:41",
+        "exit_time": "16:37:41",
+        "total_worked_hours": "05:21:35",
+        "out_of_institution_hours": "02:17:25"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:00:59",
+        "exit_time": "22:25:47",
+        "total_worked_hours": "12:36:13",
+        "out_of_institution_hours": "01:48:35"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:15:32",
+        "exit_time": "22:36:47",
+        "total_worked_hours": "12:56:29",
+        "out_of_institution_hours": "01:24:46"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:09:10",
+        "exit_time": "18:15:02",
+        "total_worked_hours": "08:20:27",
+        "out_of_institution_hours": "01:45:25"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "00:26:27",
+        "exit_time": "20:44:34",
+        "total_worked_hours": "08:09:33",
+        "out_of_institution_hours": "12:08:34"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:17:42",
+        "exit_time": "22:31:53",
+        "total_worked_hours": "00:12:36",
+        "out_of_institution_hours": "12:01:35"
+    },
+    {
+        "user_id": 1001173690,
+        "apellido": "García Gomez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "10:22:18",
+        "exit_time": "13:05:21",
+        "total_worked_hours": "01:55:25",
+        "out_of_institution_hours": "00:47:38"
+    },
+    {
+        "user_id": 1193585425,
+        "apellido": "Gomez Rios",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:05:46",
+        "exit_time": "18:04:43",
+        "total_worked_hours": "03:26:01",
+        "out_of_institution_hours": "00:32:56"
+    },
+    {
+        "user_id": 1193585425,
+        "apellido": "Gomez Rios",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:18:20",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:54:53",
+        "exit_time": "17:19:45",
+        "total_worked_hours": "07:29:53",
+        "out_of_institution_hours": "00:54:59"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:49:30",
+        "exit_time": "17:57:20",
+        "total_worked_hours": "10:07:50",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:48:32",
+        "exit_time": "11:45:35",
+        "total_worked_hours": "04:57:03",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:13:22",
+        "exit_time": "18:11:58",
+        "total_worked_hours": "09:58:36",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:47:47",
+        "exit_time": "18:04:21",
+        "total_worked_hours": "07:36:45",
+        "out_of_institution_hours": "00:39:49"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:58:28",
+        "exit_time": "18:04:58",
+        "total_worked_hours": "09:21:50",
+        "out_of_institution_hours": "00:44:40"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:59:58",
+        "exit_time": "17:59:37",
+        "total_worked_hours": "09:05:16",
+        "out_of_institution_hours": "00:54:23"
+    },
+    {
+        "user_id": 52074596,
+        "apellido": "Gomez Urueña",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:40:25",
+        "exit_time": "17:09:56",
+        "total_worked_hours": "08:55:34",
+        "out_of_institution_hours": "00:33:57"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:10:31",
+        "exit_time": "18:08:45",
+        "total_worked_hours": "07:07:37",
+        "out_of_institution_hours": "01:50:37"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:17:53",
+        "exit_time": "18:13:07",
+        "total_worked_hours": "08:50:20",
+        "out_of_institution_hours": "00:04:54"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:04:21",
+        "exit_time": "18:10:17",
+        "total_worked_hours": "09:05:56",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "06:55:38",
+        "exit_time": "17:50:28",
+        "total_worked_hours": "10:29:08",
+        "out_of_institution_hours": "00:25:42"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:03:47",
+        "exit_time": "18:29:19",
+        "total_worked_hours": "05:29:27",
+        "out_of_institution_hours": "03:56:05"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "06:52:39",
+        "exit_time": "19:33:41",
+        "total_worked_hours": "10:47:57",
+        "out_of_institution_hours": "01:53:05"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:20:46",
+        "exit_time": "18:53:02",
+        "total_worked_hours": "08:31:53",
+        "out_of_institution_hours": "01:00:23"
+    },
+    {
+        "user_id": 52193149,
+        "apellido": "Gonzalez Cañon",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:05:06",
+        "exit_time": "12:17:50",
+        "total_worked_hours": "03:12:47",
+        "out_of_institution_hours": "01:59:57"
+    },
+    {
+        "user_id": 1030608503,
+        "apellido": "Gonzalez Martinez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "10:14:27",
+        "exit_time": "18:26:55",
+        "total_worked_hours": "06:07:53",
+        "out_of_institution_hours": "02:04:35"
+    },
+    {
+        "user_id": 1030608503,
+        "apellido": "Gonzalez Martinez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:13:32",
+        "exit_time": "12:48:38",
+        "total_worked_hours": "03:57:36",
+        "out_of_institution_hours": "00:37:30"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "11:51:02",
+        "exit_time": "21:05:26",
+        "total_worked_hours": "08:22:02",
+        "out_of_institution_hours": "00:52:22"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "13:15:18",
+        "exit_time": "20:25:55",
+        "total_worked_hours": "07:03:55",
+        "out_of_institution_hours": "00:06:42"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:03:30",
+        "exit_time": "14:36:05",
+        "total_worked_hours": "06:19:30",
+        "out_of_institution_hours": "00:13:05"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "12:57:19",
+        "exit_time": "20:05:43",
+        "total_worked_hours": "06:41:21",
+        "out_of_institution_hours": "00:27:03"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "11:10:06",
+        "exit_time": "22:12:53",
+        "total_worked_hours": "09:08:09",
+        "out_of_institution_hours": "01:54:38"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "12:07:22",
+        "exit_time": "20:15:00",
+        "total_worked_hours": "07:18:12",
+        "out_of_institution_hours": "00:49:26"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "11:52:32",
+        "exit_time": "20:10:30",
+        "total_worked_hours": "08:11:56",
+        "out_of_institution_hours": "00:06:02"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "12:51:04",
+        "exit_time": "22:18:31",
+        "total_worked_hours": "08:38:25",
+        "out_of_institution_hours": "00:49:02"
+    },
+    {
+        "user_id": 1000384044,
+        "apellido": "Guerrero Mejia",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:09:57",
+        "exit_time": "11:03:40",
+        "total_worked_hours": "02:29:07",
+        "out_of_institution_hours": "00:24:36"
+    },
+    {
+        "user_id": 79952888,
+        "apellido": "Gómez Marmolejo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:03:24",
+        "exit_time": "15:52:11",
+        "total_worked_hours": "07:39:56",
+        "out_of_institution_hours": "00:08:51"
+    },
+    {
+        "user_id": 79952888,
+        "apellido": "Gómez Marmolejo",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:07:42",
+        "exit_time": "12:30:08",
+        "total_worked_hours": "04:22:26",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79952888,
+        "apellido": "Gómez Marmolejo",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:12:19",
+        "exit_time": "22:02:44",
+        "total_worked_hours": "06:59:51",
+        "out_of_institution_hours": "06:50:34"
+    },
+    {
+        "user_id": 79952888,
+        "apellido": "Gómez Marmolejo",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:05:23",
+        "exit_time": "12:17:15",
+        "total_worked_hours": "04:11:52",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:02:02",
+        "exit_time": "17:30:41",
+        "total_worked_hours": "09:16:21",
+        "out_of_institution_hours": "00:12:18"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:33:48",
+        "exit_time": "18:00:42",
+        "total_worked_hours": "10:26:54",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:05:27",
+        "exit_time": "12:04:18",
+        "total_worked_hours": "04:56:20",
+        "out_of_institution_hours": "00:02:31"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:07:28",
+        "exit_time": "18:23:19",
+        "total_worked_hours": "09:59:28",
+        "out_of_institution_hours": "00:16:23"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:01:59",
+        "exit_time": "18:23:44",
+        "total_worked_hours": "10:21:45",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:10:06",
+        "exit_time": "18:37:11",
+        "total_worked_hours": "09:46:17",
+        "out_of_institution_hours": "00:40:48"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:09:30",
+        "exit_time": "18:18:47",
+        "total_worked_hours": "09:15:59",
+        "out_of_institution_hours": "00:53:18"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:53:28",
+        "exit_time": "17:41:50",
+        "total_worked_hours": "08:04:41",
+        "out_of_institution_hours": "00:43:41"
+    },
+    {
+        "user_id": 63350571,
+        "apellido": "Herrera Rivera",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:06:08",
+        "exit_time": "12:02:51",
+        "total_worked_hours": "04:52:56",
+        "out_of_institution_hours": "00:03:47"
+    },
+    {
+        "user_id": 1030616120,
+        "apellido": "Jacobo Albarracin",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:59:50",
+        "exit_time": "10:05:39",
+        "total_worked_hours": "00:05:49",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 9101746,
+        "apellido": "Larios Martinez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:16:01",
+        "exit_time": "18:23:47",
+        "total_worked_hours": "08:14:08",
+        "out_of_institution_hours": "02:53:38"
+    },
+    {
+        "user_id": 9101746,
+        "apellido": "Larios Martinez",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:15:25",
+        "exit_time": "12:34:41",
+        "total_worked_hours": "02:18:43",
+        "out_of_institution_hours": "03:00:33"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:11:42",
+        "exit_time": "17:08:53",
+        "total_worked_hours": "08:20:01",
+        "out_of_institution_hours": "00:37:10"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:19:48",
+        "exit_time": "17:16:09",
+        "total_worked_hours": "06:37:10",
+        "out_of_institution_hours": "00:19:11"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:16:45",
+        "exit_time": "12:14:30",
+        "total_worked_hours": "04:48:22",
+        "out_of_institution_hours": "00:09:23"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:16:09",
+        "exit_time": "18:29:32",
+        "total_worked_hours": "09:49:53",
+        "out_of_institution_hours": "00:23:30"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:53:22",
+        "exit_time": "19:25:22",
+        "total_worked_hours": "10:01:17",
+        "out_of_institution_hours": "00:30:43"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:15:31",
+        "exit_time": "19:02:15",
+        "total_worked_hours": "10:06:32",
+        "out_of_institution_hours": "00:40:12"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:17:23",
+        "exit_time": "18:38:42",
+        "total_worked_hours": "09:18:30",
+        "out_of_institution_hours": "01:02:49"
+    },
+    {
+        "user_id": 7643125,
+        "apellido": "Linares Torrealba",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:03:14",
+        "exit_time": "19:03:11",
+        "total_worked_hours": "08:13:58",
+        "out_of_institution_hours": "00:45:59"
+    },
+    {
+        "user_id": 1030675768,
+        "apellido": "Lopez Galindo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:03:17",
+        "exit_time": "18:26:16",
+        "total_worked_hours": "04:22:59",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1030675768,
+        "apellido": "Lopez Galindo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:24:29",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1010238854,
+        "apellido": "Maria Nohelia",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "14:00:32",
+        "exit_time": "20:12:01",
+        "total_worked_hours": "03:31:06",
+        "out_of_institution_hours": "02:40:23"
+    },
+    {
+        "user_id": 1010238854,
+        "apellido": "Maria Nohelia",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "14:08:20",
+        "exit_time": "14:47:57",
+        "total_worked_hours": "00:39:37",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1010238854,
+        "apellido": "Maria Nohelia",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "11:05:49",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-04",
+        "arrival_time": null,
+        "exit_time": "15:10:09",
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "05:49:28",
+        "exit_time": "17:07:59",
+        "total_worked_hours": "11:18:31",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "05:47:55",
+        "exit_time": "13:02:49",
+        "total_worked_hours": "07:14:42",
+        "out_of_institution_hours": "00:00:12"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "05:26:10",
+        "exit_time": "15:04:32",
+        "total_worked_hours": "09:38:22",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "05:39:37",
+        "exit_time": "15:17:53",
+        "total_worked_hours": "09:38:16",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "05:31:41",
+        "exit_time": "15:03:54",
+        "total_worked_hours": "09:32:13",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "05:38:13",
+        "exit_time": "15:03:03",
+        "total_worked_hours": "09:24:50",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "05:39:26",
+        "exit_time": "15:05:39",
+        "total_worked_hours": "08:58:16",
+        "out_of_institution_hours": "00:27:57"
+    },
+    {
+        "user_id": 26039953,
+        "apellido": "Marquez Romero",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "05:36:58",
+        "exit_time": "11:29:38",
+        "total_worked_hours": "05:52:40",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "16:45:05",
+        "exit_time": "21:35:31",
+        "total_worked_hours": "04:50:26",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "12:25:32",
+        "exit_time": "18:12:16",
+        "total_worked_hours": "04:13:15",
+        "out_of_institution_hours": "01:33:29"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "17:20:06",
+        "exit_time": "21:44:45",
+        "total_worked_hours": "04:24:39",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "17:52:34",
+        "exit_time": "20:33:00",
+        "total_worked_hours": "02:20:06",
+        "out_of_institution_hours": "00:20:20"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "17:12:28",
+        "exit_time": "20:44:28",
+        "total_worked_hours": "03:32:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 51973435,
+        "apellido": "Martinez Murillo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "13:00:33",
+        "exit_time": "13:13:07",
+        "total_worked_hours": "-1:27:17",
+        "out_of_institution_hours": "00:45:17"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:59:59",
+        "exit_time": "19:00:02",
+        "total_worked_hours": "10:27:35",
+        "out_of_institution_hours": "00:32:28"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:52:41",
+        "exit_time": "17:11:00",
+        "total_worked_hours": "09:18:19",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:57:56",
+        "exit_time": "12:03:41",
+        "total_worked_hours": "03:05:45",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:03:20",
+        "exit_time": "11:46:12",
+        "total_worked_hours": "03:35:08",
+        "out_of_institution_hours": "00:07:44"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:54:40",
+        "exit_time": "12:08:50",
+        "total_worked_hours": "04:12:21",
+        "out_of_institution_hours": "00:01:49"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:55:48",
+        "exit_time": "19:10:14",
+        "total_worked_hours": "09:11:20",
+        "out_of_institution_hours": "00:03:06"
+    },
+    {
+        "user_id": 1026295603,
+        "apellido": "Molina Calderon",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:03:20",
+        "exit_time": "19:03:11",
+        "total_worked_hours": "10:10:32",
+        "out_of_institution_hours": "00:49:19"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "12:44:24",
+        "exit_time": "21:21:59",
+        "total_worked_hours": "08:18:45",
+        "out_of_institution_hours": "00:18:50"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "14:15:46",
+        "exit_time": "21:24:47",
+        "total_worked_hours": "07:05:12",
+        "out_of_institution_hours": "00:03:49"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "12:35:25",
+        "exit_time": "18:23:15",
+        "total_worked_hours": "05:43:28",
+        "out_of_institution_hours": "00:04:22"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:06:45",
+        "exit_time": "21:40:35",
+        "total_worked_hours": "08:22:51",
+        "out_of_institution_hours": "00:10:59"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "13:35:50",
+        "exit_time": "21:36:11",
+        "total_worked_hours": "08:00:21",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "13:39:38",
+        "exit_time": "22:02:50",
+        "total_worked_hours": "08:18:11",
+        "out_of_institution_hours": "00:05:01"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "13:51:19",
+        "exit_time": "21:18:20",
+        "total_worked_hours": "07:27:01",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "14:31:52",
+        "exit_time": "21:31:01",
+        "total_worked_hours": "06:59:09",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000727617,
+        "apellido": "Molina Guevara",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "12:38:38",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:05:15",
+        "exit_time": "14:06:00",
+        "total_worked_hours": "06:00:45",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:46:29",
+        "exit_time": "17:02:42",
+        "total_worked_hours": "09:16:13",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:44:50",
+        "exit_time": "11:11:16",
+        "total_worked_hours": "04:26:26",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:00:19",
+        "exit_time": "17:01:08",
+        "total_worked_hours": "09:00:49",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:57:36",
+        "exit_time": "17:06:27",
+        "total_worked_hours": "09:08:51",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:41:23",
+        "exit_time": "17:15:02",
+        "total_worked_hours": "09:33:39",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:53:56",
+        "exit_time": "17:01:16",
+        "total_worked_hours": "09:07:20",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80174163,
+        "apellido": "Montero Vargas",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:02:20",
+        "exit_time": "12:08:23",
+        "total_worked_hours": "03:06:03",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "17:22:17",
+        "exit_time": "20:52:16",
+        "total_worked_hours": "03:29:59",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:14:46",
+        "exit_time": "21:17:18",
+        "total_worked_hours": "04:09:59",
+        "out_of_institution_hours": "06:52:33"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "10:39:42",
+        "exit_time": "18:01:15",
+        "total_worked_hours": "02:26:08",
+        "out_of_institution_hours": "04:55:25"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:32:43",
+        "exit_time": "13:58:04",
+        "total_worked_hours": "04:02:38",
+        "out_of_institution_hours": "00:22:43"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "17:34:53",
+        "exit_time": "20:55:28",
+        "total_worked_hours": "03:20:35",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:12:00",
+        "exit_time": "21:25:38",
+        "total_worked_hours": "04:38:59",
+        "out_of_institution_hours": "06:34:39"
+    },
+    {
+        "user_id": 87944715,
+        "apellido": "Nigrinis  Ortiz",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "10:49:05",
+        "exit_time": "13:32:50",
+        "total_worked_hours": "02:43:45",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:46:05",
+        "exit_time": "21:36:40",
+        "total_worked_hours": "05:44:30",
+        "out_of_institution_hours": "06:06:05"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:08:05",
+        "exit_time": "10:18:53",
+        "total_worked_hours": "02:30:07",
+        "out_of_institution_hours": "00:40:41"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:13:42",
+        "exit_time": "12:48:54",
+        "total_worked_hours": "05:13:08",
+        "out_of_institution_hours": "00:22:04"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:59:34",
+        "exit_time": "11:06:27",
+        "total_worked_hours": "02:44:59",
+        "out_of_institution_hours": "00:21:54"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:55:27",
+        "exit_time": "21:35:55",
+        "total_worked_hours": "05:34:25",
+        "out_of_institution_hours": "06:06:03"
+    },
+    {
+        "user_id": 19448445,
+        "apellido": "Ochoa Ochoa",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:01:02",
+        "exit_time": "10:44:14",
+        "total_worked_hours": "02:40:09",
+        "out_of_institution_hours": "01:03:03"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:34:43",
+        "exit_time": "12:20:37",
+        "total_worked_hours": "02:40:39",
+        "out_of_institution_hours": "00:05:15"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "18:26:35",
+        "exit_time": "20:10:42",
+        "total_worked_hours": "01:44:07",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:26:57",
+        "exit_time": "21:19:43",
+        "total_worked_hours": "02:52:46",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:13:33",
+        "exit_time": "21:09:27",
+        "total_worked_hours": "02:55:54",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:17:44",
+        "exit_time": "20:04:01",
+        "total_worked_hours": "01:46:17",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79721272,
+        "apellido": "Osorio Hidalgo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:55:21",
+        "exit_time": "12:38:44",
+        "total_worked_hours": "02:43:23",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:01:58",
+        "exit_time": "17:29:54",
+        "total_worked_hours": "08:21:00",
+        "out_of_institution_hours": "01:06:56"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:07:22",
+        "exit_time": "19:12:04",
+        "total_worked_hours": "08:02:04",
+        "out_of_institution_hours": "01:02:38"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:08:10",
+        "exit_time": "12:05:20",
+        "total_worked_hours": "02:48:47",
+        "out_of_institution_hours": "00:08:23"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:26:12",
+        "exit_time": "18:09:48",
+        "total_worked_hours": "08:40:00",
+        "out_of_institution_hours": "01:03:36"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:57:31",
+        "exit_time": "19:06:46",
+        "total_worked_hours": "09:13:36",
+        "out_of_institution_hours": "00:55:39"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:04:21",
+        "exit_time": "18:14:28",
+        "total_worked_hours": "09:13:17",
+        "out_of_institution_hours": "00:56:50"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:26:54",
+        "exit_time": "18:19:18",
+        "total_worked_hours": "08:37:04",
+        "out_of_institution_hours": "01:15:20"
+    },
+    {
+        "user_id": 1071168990,
+        "apellido": "Pacheco Camargo",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:00:26",
+        "exit_time": "18:13:16",
+        "total_worked_hours": "09:02:00",
+        "out_of_institution_hours": "01:10:50"
+    },
+    {
+        "user_id": 1071162893,
+        "apellido": "Perdigon Avellaneda",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:14:31",
+        "exit_time": "12:23:10",
+        "total_worked_hours": "04:18:43",
+        "out_of_institution_hours": "00:49:56"
+    },
+    {
+        "user_id": 1071162893,
+        "apellido": "Perdigon Avellaneda",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:13:52",
+        "exit_time": "12:48:40",
+        "total_worked_hours": "03:57:20",
+        "out_of_institution_hours": "00:37:28"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:15:43",
+        "exit_time": "17:51:38",
+        "total_worked_hours": "09:08:34",
+        "out_of_institution_hours": "01:27:21"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "06:56:15",
+        "exit_time": "18:08:48",
+        "total_worked_hours": "11:12:33",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:41:14",
+        "exit_time": "11:26:47",
+        "total_worked_hours": "03:45:33",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:21:14",
+        "exit_time": "17:48:56",
+        "total_worked_hours": "10:27:42",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:14:12",
+        "exit_time": "17:56:10",
+        "total_worked_hours": "10:09:29",
+        "out_of_institution_hours": "00:32:29"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:21:55",
+        "exit_time": "17:59:09",
+        "total_worked_hours": "10:36:41",
+        "out_of_institution_hours": "00:00:33"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:23:39",
+        "exit_time": "17:58:43",
+        "total_worked_hours": "07:38:57",
+        "out_of_institution_hours": "02:56:07"
+    },
+    {
+        "user_id": 52441015,
+        "apellido": "Pereira Gutiérrez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:20:54",
+        "exit_time": "15:19:56",
+        "total_worked_hours": "07:59:02",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "19:35:24",
+        "exit_time": "19:47:44",
+        "total_worked_hours": "00:12:20",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "18:50:57",
+        "exit_time": "21:26:41",
+        "total_worked_hours": "02:35:44",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:16:18",
+        "exit_time": "16:17:35",
+        "total_worked_hours": "07:13:54",
+        "out_of_institution_hours": "01:47:23"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "19:19:09",
+        "exit_time": "21:33:53",
+        "total_worked_hours": "02:14:44",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:35:44",
+        "exit_time": "21:09:34",
+        "total_worked_hours": "02:33:50",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 208247753,
+        "apellido": "Pinilla Acuña",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:08:23",
+        "exit_time": "20:34:17",
+        "total_worked_hours": "02:23:04",
+        "out_of_institution_hours": "00:02:50"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:56:09",
+        "exit_time": "18:05:28",
+        "total_worked_hours": "10:03:45",
+        "out_of_institution_hours": "00:05:34"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:11:13",
+        "exit_time": "16:36:33",
+        "total_worked_hours": "08:25:20",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:52:08",
+        "exit_time": "18:08:45",
+        "total_worked_hours": "10:16:37",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:49:30",
+        "exit_time": "17:15:03",
+        "total_worked_hours": "09:25:33",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:38:58",
+        "exit_time": "17:17:15",
+        "total_worked_hours": "08:35:34",
+        "out_of_institution_hours": "00:02:43"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:16:34",
+        "exit_time": "18:21:51",
+        "total_worked_hours": "10:05:17",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1033747950,
+        "apellido": "Pinzón Gómez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:01:34",
+        "exit_time": "18:05:26",
+        "total_worked_hours": "10:03:52",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:42:23",
+        "exit_time": "18:20:43",
+        "total_worked_hours": "09:35:49",
+        "out_of_institution_hours": "00:02:31"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:53:37",
+        "exit_time": "18:12:15",
+        "total_worked_hours": "10:18:38",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:04:22",
+        "exit_time": "12:08:40",
+        "total_worked_hours": "05:00:35",
+        "out_of_institution_hours": "00:03:43"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:13:00",
+        "exit_time": "19:04:40",
+        "total_worked_hours": "09:40:15",
+        "out_of_institution_hours": "00:11:25"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:31:46",
+        "exit_time": "19:02:49",
+        "total_worked_hours": "08:44:12",
+        "out_of_institution_hours": "00:46:51"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:52:57",
+        "exit_time": "19:01:57",
+        "total_worked_hours": "10:06:50",
+        "out_of_institution_hours": "00:02:10"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:57:12",
+        "exit_time": "19:02:18",
+        "total_worked_hours": "10:05:06",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52102507,
+        "apellido": "Quintero Gonzalez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:02:56",
+        "exit_time": "18:57:52",
+        "total_worked_hours": "08:45:00",
+        "out_of_institution_hours": "00:09:56"
+    },
+    {
+        "user_id": 1074189950,
+        "apellido": "Quintero Tovar",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:51:37",
+        "exit_time": "18:23:03",
+        "total_worked_hours": "11:31:26",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1074189950,
+        "apellido": "Quintero Tovar",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:39:37",
+        "exit_time": "12:44:49",
+        "total_worked_hours": "05:16:07",
+        "out_of_institution_hours": "00:49:05"
+    },
+    {
+        "user_id": 1030609299,
+        "apellido": "Quiñones Reyes",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "18:45:36",
+        "exit_time": "20:29:30",
+        "total_worked_hours": "01:43:54",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1030609299,
+        "apellido": "Quiñones Reyes",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:09:26",
+        "exit_time": "21:39:55",
+        "total_worked_hours": "03:30:29",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1030609299,
+        "apellido": "Quiñones Reyes",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:41:33",
+        "exit_time": "21:18:27",
+        "total_worked_hours": "02:36:54",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1030609299,
+        "apellido": "Quiñones Reyes",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:45:47",
+        "exit_time": "21:26:34",
+        "total_worked_hours": "02:40:47",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:02:43",
+        "exit_time": "18:32:31",
+        "total_worked_hours": "08:11:49",
+        "out_of_institution_hours": "00:17:59"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:01:22",
+        "exit_time": "13:27:20",
+        "total_worked_hours": "04:25:58",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:57:23",
+        "exit_time": "19:07:54",
+        "total_worked_hours": "08:33:18",
+        "out_of_institution_hours": "00:37:13"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:57:00",
+        "exit_time": "19:00:39",
+        "total_worked_hours": "08:21:51",
+        "out_of_institution_hours": "00:41:48"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:53:37",
+        "exit_time": "19:06:51",
+        "total_worked_hours": "07:42:59",
+        "out_of_institution_hours": "01:30:15"
+    },
+    {
+        "user_id": 1000620036,
+        "apellido": "Rivera Guayán",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:23:50",
+        "exit_time": "13:32:17",
+        "total_worked_hours": "03:53:19",
+        "out_of_institution_hours": "00:15:08"
+    },
+    {
+        "user_id": 79313632,
+        "apellido": "Rodriguez Pulido",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "17:03:52",
+        "exit_time": "21:07:58",
+        "total_worked_hours": "04:04:06",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79313632,
+        "apellido": "Rodriguez Pulido",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:38:26",
+        "exit_time": "17:05:31",
+        "total_worked_hours": "09:01:52",
+        "out_of_institution_hours": "01:25:13"
+    },
+    {
+        "user_id": 79313632,
+        "apellido": "Rodriguez Pulido",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "16:57:16",
+        "exit_time": "21:36:20",
+        "total_worked_hours": "04:39:04",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 79313632,
+        "apellido": "Rodriguez Pulido",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:08:07",
+        "exit_time": "21:08:21",
+        "total_worked_hours": "03:00:14",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1020771499,
+        "apellido": "Rodriguez Rodriguez",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "20:45:41",
+        "exit_time": "21:34:44",
+        "total_worked_hours": "00:49:03",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1020771499,
+        "apellido": "Rodriguez Rodriguez",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:36:44",
+        "exit_time": "20:51:40",
+        "total_worked_hours": "02:14:56",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1020771499,
+        "apellido": "Rodriguez Rodriguez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:13:39",
+        "exit_time": "21:26:24",
+        "total_worked_hours": "03:12:45",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1020771499,
+        "apellido": "Rodriguez Rodriguez",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:32:45",
+        "exit_time": "20:38:40",
+        "total_worked_hours": "02:05:55",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 19400355,
+        "apellido": "Rodriguez Vargas",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:11:05",
+        "exit_time": "18:34:40",
+        "total_worked_hours": "08:59:24",
+        "out_of_institution_hours": "02:24:11"
+    },
+    {
+        "user_id": 19400355,
+        "apellido": "Rodriguez Vargas",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:10:54",
+        "exit_time": "20:02:03",
+        "total_worked_hours": "01:51:09",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 19400355,
+        "apellido": "Rodriguez Vargas",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:16:51",
+        "exit_time": "12:38:20",
+        "total_worked_hours": "03:36:00",
+        "out_of_institution_hours": "01:45:29"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "10:49:16",
+        "exit_time": "18:55:08",
+        "total_worked_hours": "08:05:52",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:47:50",
+        "exit_time": "18:52:41",
+        "total_worked_hours": "08:04:51",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:52:18",
+        "exit_time": "13:00:59",
+        "total_worked_hours": "06:08:41",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "10:01:36",
+        "exit_time": "18:56:14",
+        "total_worked_hours": "08:54:38",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:56:55",
+        "exit_time": "18:55:48",
+        "total_worked_hours": "08:58:53",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:52:01",
+        "exit_time": "18:56:21",
+        "total_worked_hours": "09:04:20",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "10:53:04",
+        "exit_time": "18:53:26",
+        "total_worked_hours": "08:00:22",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:42:34",
+        "exit_time": "18:55:03",
+        "total_worked_hours": "08:12:29",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 53101581,
+        "apellido": "Romero Rojas",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:57:04",
+        "exit_time": "12:58:19",
+        "total_worked_hours": "06:01:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 85459441,
+        "apellido": "Roncallo Ramos",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "16:22:40",
+        "exit_time": "21:49:57",
+        "total_worked_hours": "05:27:17",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 85459441,
+        "apellido": "Roncallo Ramos",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:33:38",
+        "exit_time": "15:59:29",
+        "total_worked_hours": "08:51:55",
+        "out_of_institution_hours": "00:33:56"
+    },
+    {
+        "user_id": 85459441,
+        "apellido": "Roncallo Ramos",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "16:08:35",
+        "exit_time": "21:54:41",
+        "total_worked_hours": "05:42:11",
+        "out_of_institution_hours": "00:03:55"
+    },
+    {
+        "user_id": 85459441,
+        "apellido": "Roncallo Ramos",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:41:48",
+        "exit_time": "12:37:04",
+        "total_worked_hours": "05:17:06",
+        "out_of_institution_hours": "00:38:10"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "18:29:46",
+        "exit_time": "21:44:24",
+        "total_worked_hours": "03:14:38",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:29:24",
+        "exit_time": "17:04:40",
+        "total_worked_hours": "08:47:30",
+        "out_of_institution_hours": "00:47:46"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "17:33:19",
+        "exit_time": "21:40:53",
+        "total_worked_hours": "03:36:24",
+        "out_of_institution_hours": "00:31:10"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "18:12:13",
+        "exit_time": "19:48:53",
+        "total_worked_hours": "01:36:40",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "17:54:16",
+        "exit_time": "20:14:11",
+        "total_worked_hours": "02:19:55",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:25:36",
+        "exit_time": "20:47:16",
+        "total_worked_hours": "02:21:40",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:12:14",
+        "exit_time": "22:05:14",
+        "total_worked_hours": "03:53:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52961370,
+        "apellido": "Rueda Montes",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:45:08",
+        "exit_time": "12:51:43",
+        "total_worked_hours": "04:43:11",
+        "out_of_institution_hours": "00:23:24"
+    },
+    {
+        "user_id": 80755901,
+        "apellido": "Salas Castro",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:17:15",
+        "exit_time": "18:08:56",
+        "total_worked_hours": "03:23:55",
+        "out_of_institution_hours": "00:27:46"
+    },
+    {
+        "user_id": 80755901,
+        "apellido": "Salas Castro",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "16:13:58",
+        "exit_time": "21:51:30",
+        "total_worked_hours": "05:04:24",
+        "out_of_institution_hours": "00:33:08"
+    },
+    {
+        "user_id": 80755901,
+        "apellido": "Salas Castro",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "15:37:57",
+        "exit_time": "21:06:59",
+        "total_worked_hours": "04:49:55",
+        "out_of_institution_hours": "00:39:07"
+    },
+    {
+        "user_id": 80755901,
+        "apellido": "Salas Castro",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "14:53:44",
+        "exit_time": "20:56:50",
+        "total_worked_hours": "04:56:53",
+        "out_of_institution_hours": "01:06:13"
+    },
+    {
+        "user_id": 80755901,
+        "apellido": "Salas Castro",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "14:16:35",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:54:21",
+        "exit_time": "17:02:55",
+        "total_worked_hours": "09:08:34",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:53:57",
+        "exit_time": "17:08:03",
+        "total_worked_hours": "09:14:06",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:42:45",
+        "exit_time": "12:05:22",
+        "total_worked_hours": "03:14:12",
+        "out_of_institution_hours": "00:08:25"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "12:59:16",
+        "exit_time": "17:42:52",
+        "total_worked_hours": "04:15:07",
+        "out_of_institution_hours": "00:28:29"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:55:41",
+        "exit_time": "17:04:22",
+        "total_worked_hours": "08:31:01",
+        "out_of_institution_hours": "00:37:40"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "12:14:09",
+        "exit_time": "17:03:07",
+        "total_worked_hours": "04:48:58",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1000773690,
+        "apellido": "Sanabria Tinjaca",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:47:34",
+        "exit_time": "12:04:05",
+        "total_worked_hours": "03:09:11",
+        "out_of_institution_hours": "00:07:20"
+    },
+    {
+        "user_id": 1192893050,
+        "apellido": "Sarmiento Loperena",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:49:36",
+        "exit_time": "18:05:35",
+        "total_worked_hours": "08:54:25",
+        "out_of_institution_hours": "01:21:34"
+    },
+    {
+        "user_id": 1110485987,
+        "apellido": "Segura Salinas",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "10:09:49",
+        "exit_time": "12:38:16",
+        "total_worked_hours": "01:47:21",
+        "out_of_institution_hours": "00:41:06"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:32:10",
+        "exit_time": "17:24:09",
+        "total_worked_hours": "09:48:46",
+        "out_of_institution_hours": "00:03:13"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:16:44",
+        "exit_time": "18:56:32",
+        "total_worked_hours": "09:28:16",
+        "out_of_institution_hours": "00:11:32"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:47:41",
+        "exit_time": "12:02:03",
+        "total_worked_hours": "03:12:12",
+        "out_of_institution_hours": "00:02:10"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:11:10",
+        "exit_time": "18:07:34",
+        "total_worked_hours": "04:37:37",
+        "out_of_institution_hours": "00:18:47"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:32:06",
+        "exit_time": "18:57:50",
+        "total_worked_hours": "09:22:27",
+        "out_of_institution_hours": "00:03:17"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:24:16",
+        "exit_time": "18:54:11",
+        "total_worked_hours": "09:19:21",
+        "out_of_institution_hours": "00:10:34"
+    },
+    {
+        "user_id": 1000790785,
+        "apellido": "Serrano Vela",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:41:50",
+        "exit_time": "12:01:47",
+        "total_worked_hours": "03:19:57",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "19:56:18",
+        "exit_time": "21:28:55",
+        "total_worked_hours": "01:32:37",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:39:24",
+        "exit_time": "11:53:40",
+        "total_worked_hours": "03:18:57",
+        "out_of_institution_hours": "00:55:19"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "18:18:42",
+        "exit_time": "21:36:15",
+        "total_worked_hours": "03:17:33",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:16:30",
+        "exit_time": "19:48:38",
+        "total_worked_hours": "01:32:08",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "18:55:00",
+        "exit_time": "21:23:41",
+        "total_worked_hours": "02:28:41",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014184228,
+        "apellido": "Sierra Peña",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:36:10",
+        "exit_time": "12:15:39",
+        "total_worked_hours": "03:57:07",
+        "out_of_institution_hours": "00:42:22"
+    },
+    {
+        "user_id": 1124077151,
+        "apellido": "Silva Carpio",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:17:09",
+        "exit_time": "18:16:07",
+        "total_worked_hours": "09:54:32",
+        "out_of_institution_hours": "01:04:26"
+    },
+    {
+        "user_id": 1124077151,
+        "apellido": "Silva Carpio",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "13:18:46",
+        "exit_time": "12:34:34",
+        "total_worked_hours": "-2:31:36",
+        "out_of_institution_hours": "00:44:12"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:05:33",
+        "exit_time": "18:47:42",
+        "total_worked_hours": "09:00:58",
+        "out_of_institution_hours": "00:41:11"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:07:32",
+        "exit_time": "18:59:13",
+        "total_worked_hours": "09:28:44",
+        "out_of_institution_hours": "00:22:57"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:57:51",
+        "exit_time": "18:04:17",
+        "total_worked_hours": "07:36:50",
+        "out_of_institution_hours": "00:29:36"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:55:15",
+        "exit_time": "18:41:38",
+        "total_worked_hours": "09:20:39",
+        "out_of_institution_hours": "00:25:44"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:53:36",
+        "exit_time": "15:37:26",
+        "total_worked_hours": "06:30:45",
+        "out_of_institution_hours": "00:13:05"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:22:07",
+        "exit_time": "17:14:11",
+        "total_worked_hours": "06:48:25",
+        "out_of_institution_hours": "01:03:39"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:55:10",
+        "exit_time": "18:53:09",
+        "total_worked_hours": "08:51:18",
+        "out_of_institution_hours": "01:06:41"
+    },
+    {
+        "user_id": 1023923529,
+        "apellido": "Suarez Villaizon",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:16:40",
+        "exit_time": "12:43:05",
+        "total_worked_hours": "05:26:25",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:23:44",
+        "exit_time": "18:31:01",
+        "total_worked_hours": "10:32:02",
+        "out_of_institution_hours": "00:35:15"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:39:30",
+        "exit_time": "18:59:18",
+        "total_worked_hours": "09:45:12",
+        "out_of_institution_hours": "00:34:36"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:15:47",
+        "exit_time": "13:32:55",
+        "total_worked_hours": "05:25:49",
+        "out_of_institution_hours": "00:51:19"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:03:39",
+        "exit_time": "19:22:46",
+        "total_worked_hours": "09:48:16",
+        "out_of_institution_hours": "00:30:51"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:45:49",
+        "exit_time": "19:21:29",
+        "total_worked_hours": "09:27:19",
+        "out_of_institution_hours": "01:08:21"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:50:36",
+        "exit_time": "19:47:30",
+        "total_worked_hours": "10:02:58",
+        "out_of_institution_hours": "00:53:56"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:57:52",
+        "exit_time": "19:33:36",
+        "total_worked_hours": "09:31:47",
+        "out_of_institution_hours": "01:03:57"
+    },
+    {
+        "user_id": 1018432702,
+        "apellido": "Suavita Pachón",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:01:14",
+        "exit_time": "18:53:24",
+        "total_worked_hours": "08:46:21",
+        "out_of_institution_hours": "01:05:49"
+    },
+    {
+        "user_id": 1034398393,
+        "apellido": "Tellez Bazurdo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:20:13",
+        "exit_time": "16:47:52",
+        "total_worked_hours": "02:38:43",
+        "out_of_institution_hours": "06:48:56"
+    },
+    {
+        "user_id": 1034398393,
+        "apellido": "Tellez Bazurdo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:43:30",
+        "exit_time": "09:48:14",
+        "total_worked_hours": "02:04:44",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 52994439,
+        "apellido": "Tocaria Blanco",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "16:11:56",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:34:43",
+        "exit_time": "18:12:47",
+        "total_worked_hours": "08:19:15",
+        "out_of_institution_hours": "00:18:49"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:29:30",
+        "exit_time": "18:04:18",
+        "total_worked_hours": "08:34:48",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:37:13",
+        "exit_time": "13:04:39",
+        "total_worked_hours": "06:26:33",
+        "out_of_institution_hours": "00:00:53"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:53:35",
+        "exit_time": "18:12:41",
+        "total_worked_hours": "09:08:07",
+        "out_of_institution_hours": "00:10:59"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:50:21",
+        "exit_time": "18:03:20",
+        "total_worked_hours": "08:11:26",
+        "out_of_institution_hours": "00:01:33"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:50:04",
+        "exit_time": "18:04:50",
+        "total_worked_hours": "09:09:47",
+        "out_of_institution_hours": "00:04:59"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:37:49",
+        "exit_time": "18:09:13",
+        "total_worked_hours": "09:05:59",
+        "out_of_institution_hours": "00:25:25"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:42:05",
+        "exit_time": "18:01:07",
+        "total_worked_hours": "08:00:48",
+        "out_of_institution_hours": "00:18:14"
+    },
+    {
+        "user_id": 1077483654,
+        "apellido": "Turizo Turizo",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:32:50",
+        "exit_time": "13:17:58",
+        "total_worked_hours": "06:45:08",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:52:04",
+        "exit_time": "18:00:42",
+        "total_worked_hours": "08:30:47",
+        "out_of_institution_hours": "00:37:51"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:00:51",
+        "exit_time": "18:00:31",
+        "total_worked_hours": "08:21:53",
+        "out_of_institution_hours": "00:37:47"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:59:45",
+        "exit_time": "14:14:45",
+        "total_worked_hours": "05:20:10",
+        "out_of_institution_hours": "01:54:50"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:06:59",
+        "exit_time": "19:12:46",
+        "total_worked_hours": "02:04:45",
+        "out_of_institution_hours": "09:01:02"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:08:05",
+        "exit_time": "19:07:25",
+        "total_worked_hours": "09:31:31",
+        "out_of_institution_hours": "00:27:49"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "13:52:51",
+        "exit_time": "19:18:12",
+        "total_worked_hours": "04:24:48",
+        "out_of_institution_hours": "01:00:33"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:52:01",
+        "exit_time": "18:47:14",
+        "total_worked_hours": "08:43:22",
+        "out_of_institution_hours": "01:11:51"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:06:56",
+        "exit_time": "18:53:02",
+        "total_worked_hours": "08:25:49",
+        "out_of_institution_hours": "01:20:17"
+    },
+    {
+        "user_id": 1010189814,
+        "apellido": "Uscategui  Cruz",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "07:28:02",
+        "exit_time": "12:38:25",
+        "total_worked_hours": "03:25:02",
+        "out_of_institution_hours": "01:45:21"
+    },
+    {
+        "user_id": 1028783867,
+        "apellido": "Valencia Alarcón",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:31:39",
+        "exit_time": "16:12:37",
+        "total_worked_hours": "05:46:32",
+        "out_of_institution_hours": "00:54:26"
+    },
+    {
+        "user_id": 1028783867,
+        "apellido": "Valencia Alarcón",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:53:25",
+        "exit_time": "12:38:10",
+        "total_worked_hours": "02:03:34",
+        "out_of_institution_hours": "00:41:11"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:08:18",
+        "exit_time": "19:04:47",
+        "total_worked_hours": "10:12:43",
+        "out_of_institution_hours": "00:43:46"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:12:53",
+        "exit_time": "19:27:35",
+        "total_worked_hours": "08:26:41",
+        "out_of_institution_hours": "00:48:01"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "10:19:34",
+        "exit_time": "19:25:47",
+        "total_worked_hours": "08:42:13",
+        "out_of_institution_hours": "00:24:00"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "10:06:00",
+        "exit_time": "19:11:07",
+        "total_worked_hours": "08:49:11",
+        "out_of_institution_hours": "00:15:56"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "10:02:33",
+        "exit_time": "19:17:06",
+        "total_worked_hours": "08:41:03",
+        "out_of_institution_hours": "00:33:30"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:16:39",
+        "exit_time": "19:00:54",
+        "total_worked_hours": "11:44:15",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:55:50",
+        "exit_time": "19:03:57",
+        "total_worked_hours": "08:37:03",
+        "out_of_institution_hours": "00:31:04"
+    },
+    {
+        "user_id": 1014217333,
+        "apellido": "Vargas Perèz",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:05:30",
+        "exit_time": "12:05:29",
+        "total_worked_hours": "02:59:59",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 80032023,
+        "apellido": "Vega Rodriguez",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:54:23",
+        "exit_time": "11:49:35",
+        "total_worked_hours": "02:46:23",
+        "out_of_institution_hours": "00:08:49"
+    },
+    {
+        "user_id": 1019072953,
+        "apellido": "Velez Ospino",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "18:17:30",
+        "exit_time": "21:27:37",
+        "total_worked_hours": "03:00:07",
+        "out_of_institution_hours": "00:10:00"
+    },
+    {
+        "user_id": 1019072953,
+        "apellido": "Velez Ospino",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "14:00:31",
+        "exit_time": "18:29:28",
+        "total_worked_hours": "04:09:08",
+        "out_of_institution_hours": "00:19:49"
+    },
+    {
+        "user_id": 1019072953,
+        "apellido": "Velez Ospino",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "18:19:24",
+        "exit_time": "21:46:27",
+        "total_worked_hours": "03:20:16",
+        "out_of_institution_hours": "00:06:47"
+    },
+    {
+        "user_id": 1019072953,
+        "apellido": "Velez Ospino",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "18:11:41",
+        "exit_time": "21:46:16",
+        "total_worked_hours": "03:24:38",
+        "out_of_institution_hours": "00:09:57"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:00:34",
+        "exit_time": "17:19:50",
+        "total_worked_hours": "08:23:55",
+        "out_of_institution_hours": "00:55:21"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:35:28",
+        "exit_time": "18:02:27",
+        "total_worked_hours": "10:26:59",
+        "out_of_institution_hours": "00:00:00"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:57:41",
+        "exit_time": "12:45:03",
+        "total_worked_hours": "05:27:11",
+        "out_of_institution_hours": "00:20:11"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:56:17",
+        "exit_time": "18:08:30",
+        "total_worked_hours": "09:24:03",
+        "out_of_institution_hours": "00:48:10"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:46:41",
+        "exit_time": "18:05:45",
+        "total_worked_hours": "09:09:26",
+        "out_of_institution_hours": "01:09:38"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:41:58",
+        "exit_time": "18:09:58",
+        "total_worked_hours": "09:24:23",
+        "out_of_institution_hours": "01:03:37"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:00:04",
+        "exit_time": "18:16:24",
+        "total_worked_hours": "09:16:45",
+        "out_of_institution_hours": "00:59:35"
+    },
+    {
+        "user_id": 1026565187,
+        "apellido": "Zorro Retavizca",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:59:08",
+        "exit_time": "18:23:41",
+        "total_worked_hours": "09:03:03",
+        "out_of_institution_hours": "01:21:30"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:59:36",
+        "exit_time": "18:31:07",
+        "total_worked_hours": "08:59:23",
+        "out_of_institution_hours": "00:32:08"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:11:14",
+        "exit_time": "18:59:21",
+        "total_worked_hours": "07:54:59",
+        "out_of_institution_hours": "01:53:08"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:10:44",
+        "exit_time": "13:32:56",
+        "total_worked_hours": "05:39:57",
+        "out_of_institution_hours": "00:42:15"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:03:49",
+        "exit_time": "19:22:47",
+        "total_worked_hours": "10:18:32",
+        "out_of_institution_hours": "00:00:26"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:57:38",
+        "exit_time": "19:21:36",
+        "total_worked_hours": "09:58:18",
+        "out_of_institution_hours": "00:25:40"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:01:44",
+        "exit_time": "19:47:46",
+        "total_worked_hours": "08:58:15",
+        "out_of_institution_hours": "01:47:47"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:59:12",
+        "exit_time": "19:33:48",
+        "total_worked_hours": "09:22:00",
+        "out_of_institution_hours": "01:12:36"
+    },
+    {
+        "user_id": 1088340589,
+        "apellido": "Álvarez Realpe",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:01:32",
+        "exit_time": "19:03:05",
+        "total_worked_hours": "08:44:26",
+        "out_of_institution_hours": "01:17:07"
+    }
+]

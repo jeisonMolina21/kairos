@@ -1,0 +1,13 @@
+[
+  {
+    "user_id": 9101746,
+    "attendance_date": "2025-09-27",
+    "arrival_time": "07:30:39",
+    "assigned_arrival_time": "08:00:00",
+    "exit_time": "16:14:56",
+    "assigned_exit_time": "17:00:00",
+    "total_worked_hours": "05:36:00",
+    "out_of_institution_hours": "03:08:17",
+    "permissions": []
+  }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "user_id": "Desconocido",
+        "nombre": "Nombre",
+        "apellido": "Apellido",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "00:00:00",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00"
+    }
+]

@@ -1,0 +1,310 @@
+// {
+  "_type": "Project",
+  "_id": "PROJ_abc12345",
+  "name": "MarketifyDomainModel_Structured_Complete",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "MODEL_def67890",
+      "name": "DomainModel",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "PKG_core1",
+          "name": "CoreTenant",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_company1",
+              "name": "Company",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "name", "type": "String"},
+                {"_type": "UMLAttribute", "name": "nit", "type": "String"},
+                {"_type": "UMLAttribute", "name": "status", "type": "enum {ACTIVE,SUSPENDED,CANCELLED}"},
+                {"_type": "UMLAttribute", "name": "defaultCurrency", "type": "CHAR(3)"},
+                {"_type": "UMLAttribute", "name": "createdAt", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "updatedAt", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_license1",
+              "name": "License",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "planTier", "type": "enum {FREE,STANDARD,PREMIUM}"},
+                {"_type": "UMLAttribute", "name": "startsAt", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "endsAt", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "maxProducts", "type": "int"},
+                {"_type": "UMLAttribute", "name": "uiCustomizationLevel", "type": "enum {NONE,COLORS,FULL}"},
+                {"_type": "UMLAttribute", "name": "supportType", "type": "enum {NONE,BASIC_24_7,PRIORITY_24_7}"},
+                {"_type": "UMLAttribute", "name": "price", "type": "decimal"},
+                {"_type": "UMLAttribute", "name": "features", "type": "JSON"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_subscription1",
+              "name": "Subscription",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "licenseId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "status", "type": "String"},
+                {"_type": "UMLAttribute", "name": "startsAt", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "endsAt", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_billing1",
+              "name": "BillingTransaction",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "licenseId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "amount", "type": "decimal"},
+                {"_type": "UMLAttribute", "name": "status", "type": "String"},
+                {"_type": "UMLAttribute", "name": "createdAt", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_pricelist1",
+              "name": "PriceList",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "name", "type": "String"},
+                {"_type": "UMLAttribute", "name": "currency", "type": "CHAR(3)"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_priceentry1",
+              "name": "PriceEntry",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "priceListId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "skuId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "price", "type": "decimal"},
+                {"_type": "UMLAttribute", "name": "validFrom", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "validTo", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_featureflag1",
+              "name": "FeatureFlag",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "key", "type": "String"},
+                {"_type": "UMLAttribute", "name": "enabled", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "targets", "type": "JSON"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_apikey1",
+              "name": "APIKey",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "key", "type": "String"},
+                {"_type": "UMLAttribute", "name": "scopes", "type": "JSON"},
+                {"_type": "UMLAttribute", "name": "revoked", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "createdAt", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_integration1",
+              "name": "Integration",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "type", "type": "String"},
+                {"_type": "UMLAttribute", "name": "config", "type": "JSON"},
+                {"_type": "UMLAttribute", "name": "enabled", "type": "bool"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_webhook1",
+              "name": "WebhookSubscription",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "url", "type": "String"},
+                {"_type": "UMLAttribute", "name": "events", "type": "JSON"},
+                {"_type": "UMLAttribute", "name": "active", "type": "bool"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_storefront1",
+              "name": "Storefront",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "domain", "type": "String"},
+                {"_type": "UMLAttribute", "name": "themeId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "status", "type": "String"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_theme1",
+              "name": "Theme",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "name", "type": "String"},
+                {"_type": "UMLAttribute", "name": "baseCss", "type": "Text"},
+                {"_type": "UMLAttribute", "name": "variables", "type": "JSON"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_uicust1",
+              "name": "UICustomization",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "allowColors", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "allowIcons", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "allowLayoutChanges", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "themeId", "type": "UUID"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_support1",
+              "name": "SupportService",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "availability", "type": "enum {NONE,BASIC,PRIORITY}"},
+                {"_type": "UMLAttribute", "name": "responseTime", "type": "String"},
+                {"_type": "UMLAttribute", "name": "slaDocsUrl", "type": "String"}
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "PKG_auth1",
+          "name": "Auth",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_user1",
+              "name": "User ",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "firstName", "type": "String"},
+                {"_type": "UMLAttribute", "name": "lastName", "type": "String"},
+                {"_type": "UMLAttribute", "name": "email", "type": "String"},
+                {"_type": "UMLAttribute", "name": "passwordHash", "type": "String"},
+                {"_type": "UMLAttribute", "name": "status", "type": "String"},
+                {"_type": "UMLAttribute", "name": "lastLogin", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_role1",
+              "name": "Role",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "name", "type": "String"},
+                {"_type": "UMLAttribute", "name": "description", "type": "String"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_permission1",
+              "name": "Permission",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "code", "type": "String"},
+                {"_type": "UMLAttribute", "name": "description", "type": "String"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_apikey2",
+              "name": "APIKey",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "key", "type": "String"},
+                {"_type": "UMLAttribute", "name": "scopes", "type": "JSON"},
+                {"_type": "UMLAttribute", "name": "revoked", "type": "bool"},
+                {"_type": "UMLAttribute", "name": "createdAt", "type": "Date"}
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "PKG_catalog1",
+          "name": "Catalog",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_product1",
+              "name": "Product",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "title", "type": "String"},
+                {"_type": "UMLAttribute", "name": "description", "type": "Text"},
+                {"_type": "UMLAttribute", "name": "status", "type": "enum {DRAFT,PUBLISHED,ARCHIVED}"},
+                {"_type": "UMLAttribute", "name": "createdAt", "type": "Date"},
+                {"_type": "UMLAttribute", "name": "updatedAt", "type": "Date"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_category1",
+              "name": "Category",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "name", "type": "String"},
+                {"_type": "UMLAttribute", "name": "parentId", "type": "UUID"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_sku1",
+              "name": "SKU",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "productId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "sku", "type": "String"},
+                {"_type": "UMLAttribute", "name": "attributes", "type": "JSON"},
+                {"_type": "UMLAttribute", "name": "price", "type": "decimal"},
+                {"_type": "UMLAttribute", "name": "currency", "type": "CHAR(3)"},
+                {"_type": "UMLAttribute", "name": "barcode", "type": "String"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_media1",
+              "name": "MediaAsset",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "companyId", "type": "UUID"},
+                {"_type": "UMLAttribute", "name": "url", "type": "String"},
+                {"_type": "UMLAttribute", "name": "type", "type": "enum {IMAGE,VIDEO,DOC}"},
+                {"_type": "UMLAttribute", "name": "altText", "type": "String"}
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "CLS_pricelist2",
+              "name": "PriceList",
+              "attributes": [
+                {"_type": "UMLAttribute", "name": "id", "type": "UUID"},
+                {"_type": "UMLAttribute

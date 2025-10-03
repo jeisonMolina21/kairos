@@ -1,0 +1,19 @@
+{
+  "rol": {
+    "id": 26,
+    "rol": "LIDER"
+  },
+  "detalle": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/26",
+    "status": 200,
+    "json": {
+      "id": 26,
+      "rol": "LIDER"
+    }
+  },
+  "permisos": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/26/permisos",
+    "status": 404,
+    "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/roles/26/permisos</pre>\n</body>\n</html>\n"
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": 4,
+    "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+    "correo": "jgturizo2025@gmail.com",
+    "cargo": "RECTORA",
+    "area": "RECTORIA",
+    "jefeInmediato": null
+  },
+  {
+    "id": 5,
+    "nombre": "JOSE NICOLAI CARDENAS PULIDO",
+    "correo": "DIRECCION.TIC@UNIHORIZONTE.EDU.CO",
+    "cargo": "DIRECTOR",
+    "area": "DIRECCION DE TECNOLOGIA",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "jgturizo2025@gmail.com",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "YAMILE PEREIRA GUTIERREZ",
+    "correo": "turizosmart@gmail.com",
+    "cargo": "VICERRECTORA",
+    "area": "ADMINISTRATIVA Y FINANCIERA",
+    "jefeInmediato": {
+      "id": 4,
+      "nombre": "DIANA PATRICIA CAMARGO RAMIREZ",
+      "correo": "jgturizo2025@gmail.com",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "LEIDY CONSUELO CARDENAS BARRUETO",
+    "correo": "turizogregoriojose@gmail.com",
+    "cargo": "COORDINADORA",
+    "area": "TALENTO HUMANO Y NOMINA",
+    "jefeInmediato": {
+      "id": 9,
+      "nombre": "YAMILE PEREIRA GUTIERREZ",
+      "correo": "turizosmart@gmail.com",
+      "asignadoPor": "supervisor_id"
+    }
+  },
+  {
+    "id": 43,
+    "nombre": "JOSÉ GREGORIO TURIZO TURIZO",
+    "correo": "tecnico1@unihorizonte.edu.co",
+    "cargo": "ASISTENTE",
+    "area": "DIRECCION DE TECNOLOGIA",
+    "jefeInmediato": {
+      "id": 5,
+      "nombre": "JOSE NICOLAI CARDENAS PULIDO",
+      "correo": "DIRECCION.TIC@UNIHORIZONTE.EDU.CO",
+      "asignadoPor": "areaChief"
+    }
+  },
+  {
+    "id": 44,
+    "nombre": "Admin Supremo",
+    "correo": "admin@admin.com",
+    "cargo": "Admin",
+    "area": null,
+    "jefeInmediato": null
+  }
+]

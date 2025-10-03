@@ -1,0 +1,19 @@
+{
+  "rol": {
+    "id": 1,
+    "rol": "DIRECTORA"
+  },
+  "detalle": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/1",
+    "status": 200,
+    "json": {
+      "id": 1,
+      "rol": "DIRECTORA"
+    }
+  },
+  "permisos": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/1/permisos",
+    "status": 404,
+    "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/roles/1/permisos</pre>\n</body>\n</html>\n"
+  }
+}

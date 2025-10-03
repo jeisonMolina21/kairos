@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "rol": "DIRECTORA"
+  },
+  {
+    "id": 2,
+    "rol": "VICERRECTORA"
+  },
+  {
+    "id": 3,
+    "rol": "RECTORA"
+  },
+  {
+    "id": 4,
+    "rol": "DIRECTOR"
+  },
+  {
+    "id": 5,
+    "rol": "COORDINADORA"
+  },
+  {
+    "id": 6,
+    "rol": "ANALISTA"
+  },
+  {
+    "id": 7,
+    "rol": "COORDINADOR"
+  },
+  {
+    "id": 8,
+    "rol": "SECRETARIA GENERAL"
+  },
+  {
+    "id": 9,
+    "rol": "RECEPCIONISTA"
+  },
+  {
+    "id": 10,
+    "rol": "AUXILIAR MANTENIMIENTO, SERVICIOS GENERALES Y MENSAJERIA"
+  },
+  {
+    "id": 11,
+    "rol": "AUXILIAR SERVICIOS GENERALES"
+  },
+  {
+    "id": 12,
+    "rol": "AUXILIAR ADMINISTRATIVO Y MENSAJERIA"
+  },
+  {
+    "id": 13,
+    "rol": "DOCENTE"
+  },
+  {
+    "id": 14,
+    "rol": "PRACTICANTE UNIVERSITARIA (PSICOLOGIA)"
+  },
+  {
+    "id": 15,
+    "rol": "AUXILIAR"
+  },
+  {
+    "id": 16,
+    "rol": "ASISTENTE"
+  },
+  {
+    "id": 17,
+    "rol": "ADMINISTRADORA PLATAFORMA LMS"
+  },
+  {
+    "id": 18,
+    "rol": "DISEÑADOR INSTRUCCIONAL"
+  },
+  {
+    "id": 19,
+    "rol": "DISEÑADOR GRAFICO E-LEARNING"
+  },
+  {
+    "id": 20,
+    "rol": "DISEÑADOR GRAFICO"
+  },
+  {
+    "id": 21,
+    "rol": "ASISTENTE DE BIBLIOTECA"
+  },
+  {
+    "id": 22,
+    "rol": "COORDINADORA ACADEMICA"
+  },
+  {
+    "id": 23,
+    "rol": "DIRECTOR DE INVESTIGACIONES"
+  },
+  {
+    "id": 24,
+    "rol": "AUXILIAR DE ADMISIONES"
+  },
+  {
+    "id": 25,
+    "rol": "COORDINADOR DE COMUNICACIONES"
+  },
+  {
+    "id": 26,
+    "rol": "LIDER"
+  },
+  {
+    "id": 27,
+    "rol": "ASESOR COMERCIAL"
+  },
+  {
+    "id": 28,
+    "rol": "Admin"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "rol": {
+    "id": 24,
+    "rol": "AUXILIAR DE ADMISIONES"
+  },
+  "detalle": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/24",
+    "status": 200,
+    "json": {
+      "id": 24,
+      "rol": "AUXILIAR DE ADMISIONES"
+    }
+  },
+  "permisos": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/24/permisos",
+    "status": 404,
+    "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/roles/24/permisos</pre>\n</body>\n</html>\n"
+  }
+}

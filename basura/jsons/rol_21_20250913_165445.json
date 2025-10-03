@@ -1,0 +1,19 @@
+{
+  "rol": {
+    "id": 21,
+    "rol": "ASISTENTE DE BIBLIOTECA"
+  },
+  "detalle": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/21",
+    "status": 200,
+    "json": {
+      "id": 21,
+      "rol": "ASISTENTE DE BIBLIOTECA"
+    }
+  },
+  "permisos": {
+    "endpoint": "http://10.0.1.14:5000/api/roles/21/permisos",
+    "status": 404,
+    "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/roles/21/permisos</pre>\n</body>\n</html>\n"
+  }
+}

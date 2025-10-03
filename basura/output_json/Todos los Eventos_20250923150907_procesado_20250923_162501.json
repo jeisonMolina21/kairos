@@ -1,0 +1,2333 @@
+[
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "13:07:09",
+        "exit_time": "22:10:06",
+        "total_worked_hours": "06:11:09",
+        "out_of_institution_hours": "02:51:48",
+        "net_hours": "06:11:09"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "11:58:31",
+        "exit_time": "20:05:16",
+        "total_worked_hours": "08:06:45",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:06:45"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "12:01:20",
+        "exit_time": "21:21:26",
+        "total_worked_hours": "09:05:41",
+        "out_of_institution_hours": "00:14:25",
+        "net_hours": "09:05:41"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "11:51:02",
+        "exit_time": "21:05:26",
+        "total_worked_hours": "08:22:02",
+        "out_of_institution_hours": "00:52:22",
+        "net_hours": "08:22:02"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "13:15:18",
+        "exit_time": "20:25:55",
+        "total_worked_hours": "07:03:55",
+        "out_of_institution_hours": "00:06:42",
+        "net_hours": "07:03:55"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:03:30",
+        "exit_time": "14:36:05",
+        "total_worked_hours": "06:19:30",
+        "out_of_institution_hours": "00:13:05",
+        "net_hours": "06:19:30"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "12:57:19",
+        "exit_time": "20:05:43",
+        "total_worked_hours": "06:43:13",
+        "out_of_institution_hours": "00:25:11",
+        "net_hours": "06:43:13"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "11:10:06",
+        "exit_time": "22:12:53",
+        "total_worked_hours": "09:08:09",
+        "out_of_institution_hours": "01:54:38",
+        "net_hours": "09:08:09"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "12:07:22",
+        "exit_time": "20:15:00",
+        "total_worked_hours": "07:18:12",
+        "out_of_institution_hours": "00:49:26",
+        "net_hours": "07:18:12"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "11:52:32",
+        "exit_time": "20:10:30",
+        "total_worked_hours": "08:11:56",
+        "out_of_institution_hours": "00:06:02",
+        "net_hours": "08:11:56"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "12:51:04",
+        "exit_time": "22:18:31",
+        "total_worked_hours": "08:38:25",
+        "out_of_institution_hours": "00:49:02",
+        "net_hours": "08:38:25"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:09:56",
+        "exit_time": "15:19:13",
+        "total_worked_hours": "06:44:41",
+        "out_of_institution_hours": "00:24:36",
+        "net_hours": "06:44:41"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "12:54:15",
+        "exit_time": "22:35:37",
+        "total_worked_hours": "09:25:11",
+        "out_of_institution_hours": "00:16:11",
+        "net_hours": "09:25:11"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "11:51:17",
+        "exit_time": "20:00:23",
+        "total_worked_hours": "07:33:18",
+        "out_of_institution_hours": "00:35:48",
+        "net_hours": "07:33:18"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "11:52:45",
+        "exit_time": "23:20:05",
+        "total_worked_hours": "10:11:12",
+        "out_of_institution_hours": "01:16:08",
+        "net_hours": "10:11:12"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "12:12:48",
+        "exit_time": "22:10:12",
+        "total_worked_hours": "08:52:13",
+        "out_of_institution_hours": "01:05:11",
+        "net_hours": "08:52:13"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "13:01:33",
+        "exit_time": "21:45:03",
+        "total_worked_hours": "07:25:52",
+        "out_of_institution_hours": "01:17:38",
+        "net_hours": "07:25:52"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "08:19:25",
+        "exit_time": "16:09:12",
+        "total_worked_hours": "07:39:21",
+        "out_of_institution_hours": "00:10:26",
+        "net_hours": "07:39:21"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "12:55:50",
+        "exit_time": "19:56:42",
+        "total_worked_hours": "06:38:34",
+        "out_of_institution_hours": "00:22:18",
+        "net_hours": "06:38:34"
+    },
+    {
+        "user_id": "1000384044",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "11:56:13",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "09:48:15",
+        "exit_time": "19:05:11",
+        "total_worked_hours": "08:57:32",
+        "out_of_institution_hours": "00:19:24",
+        "net_hours": "08:57:32"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:02:43",
+        "exit_time": "18:32:31",
+        "total_worked_hours": "08:11:49",
+        "out_of_institution_hours": "00:17:59",
+        "net_hours": "08:11:49"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "09:01:22",
+        "exit_time": "13:27:20",
+        "total_worked_hours": "04:25:58",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:25:58"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:57:23",
+        "exit_time": "19:07:54",
+        "total_worked_hours": "08:35:09",
+        "out_of_institution_hours": "00:35:22",
+        "net_hours": "08:35:09"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:57:00",
+        "exit_time": "19:00:39",
+        "total_worked_hours": "08:21:51",
+        "out_of_institution_hours": "00:41:48",
+        "net_hours": "08:21:51"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:53:37",
+        "exit_time": "19:06:51",
+        "total_worked_hours": "07:42:59",
+        "out_of_institution_hours": "01:30:15",
+        "net_hours": "07:42:59"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "09:23:50",
+        "exit_time": "13:32:17",
+        "total_worked_hours": "03:53:19",
+        "out_of_institution_hours": "00:15:08",
+        "net_hours": "03:53:19"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "09:53:15",
+        "exit_time": "19:00:30",
+        "total_worked_hours": "08:26:12",
+        "out_of_institution_hours": "00:41:03",
+        "net_hours": "08:26:12"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "10:00:05",
+        "exit_time": "19:07:05",
+        "total_worked_hours": "08:38:37",
+        "out_of_institution_hours": "00:28:23",
+        "net_hours": "08:38:37"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "10:02:00",
+        "exit_time": "19:31:09",
+        "total_worked_hours": "08:57:44",
+        "out_of_institution_hours": "00:31:25",
+        "net_hours": "08:57:44"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "10:00:56",
+        "exit_time": "21:20:47",
+        "total_worked_hours": "10:25:18",
+        "out_of_institution_hours": "00:54:33",
+        "net_hours": "10:25:18"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "10:01:09",
+        "exit_time": "21:45:08",
+        "total_worked_hours": "11:26:28",
+        "out_of_institution_hours": "00:17:31",
+        "net_hours": "11:26:28"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "07:58:26",
+        "exit_time": "13:49:14",
+        "total_worked_hours": "05:40:25",
+        "out_of_institution_hours": "00:10:23",
+        "net_hours": "05:40:25"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "09:48:39",
+        "exit_time": "19:24:45",
+        "total_worked_hours": "09:13:48",
+        "out_of_institution_hours": "00:22:18",
+        "net_hours": "09:13:48"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "10:59:10",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "1000620036",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "11:51:27",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "08:57:14",
+        "exit_time": "19:03:52",
+        "total_worked_hours": "09:06:02",
+        "out_of_institution_hours": "01:00:36",
+        "net_hours": "09:06:02"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "07:39:41",
+        "exit_time": "17:12:03",
+        "total_worked_hours": "08:52:33",
+        "out_of_institution_hours": "00:39:49",
+        "net_hours": "08:52:33"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "07:59:04",
+        "exit_time": "17:53:39",
+        "total_worked_hours": "08:43:42",
+        "out_of_institution_hours": "01:10:53",
+        "net_hours": "08:43:42"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:57:50",
+        "exit_time": "19:02:04",
+        "total_worked_hours": "08:38:59",
+        "out_of_institution_hours": "00:25:15",
+        "net_hours": "08:38:59"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:47:44",
+        "exit_time": "17:02:05",
+        "total_worked_hours": "08:45:35",
+        "out_of_institution_hours": "00:28:46",
+        "net_hours": "08:45:35"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:44:22",
+        "exit_time": "10:04:43",
+        "total_worked_hours": "03:20:21",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:20:21"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:45:47",
+        "exit_time": "19:01:47",
+        "total_worked_hours": "09:52:30",
+        "out_of_institution_hours": "00:23:30",
+        "net_hours": "09:52:30"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:55:36",
+        "exit_time": "17:02:26",
+        "total_worked_hours": "07:08:26",
+        "out_of_institution_hours": "01:58:24",
+        "net_hours": "07:08:26"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:32:41",
+        "exit_time": "19:02:18",
+        "total_worked_hours": "08:58:54",
+        "out_of_institution_hours": "00:30:43",
+        "net_hours": "08:58:54"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:39:07",
+        "exit_time": "19:01:26",
+        "total_worked_hours": "08:25:43",
+        "out_of_institution_hours": "00:56:36",
+        "net_hours": "08:25:43"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:37:18",
+        "exit_time": "17:04:23",
+        "total_worked_hours": "08:41:02",
+        "out_of_institution_hours": "00:46:03",
+        "net_hours": "08:41:02"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:41:19",
+        "exit_time": "12:01:06",
+        "total_worked_hours": "03:19:47",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:19:47"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "07:44:30",
+        "exit_time": "18:02:08",
+        "total_worked_hours": "09:38:59",
+        "out_of_institution_hours": "00:38:39",
+        "net_hours": "09:38:59"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "09:49:10",
+        "exit_time": "19:06:00",
+        "total_worked_hours": "09:05:35",
+        "out_of_institution_hours": "00:11:15",
+        "net_hours": "09:05:35"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "07:50:19",
+        "exit_time": "17:02:24",
+        "total_worked_hours": "08:49:50",
+        "out_of_institution_hours": "00:22:15",
+        "net_hours": "08:49:50"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "09:44:27",
+        "exit_time": "19:02:13",
+        "total_worked_hours": "08:51:13",
+        "out_of_institution_hours": "00:26:33",
+        "net_hours": "08:51:13"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "07:48:33",
+        "exit_time": "17:05:14",
+        "total_worked_hours": "09:06:54",
+        "out_of_institution_hours": "00:09:47",
+        "net_hours": "09:06:54"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "07:39:27",
+        "exit_time": "18:31:45",
+        "total_worked_hours": "10:25:21",
+        "out_of_institution_hours": "00:26:57",
+        "net_hours": "10:25:21"
+    },
+    {
+        "user_id": "1000623453",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "09:35:33",
+        "exit_time": "11:38:32",
+        "total_worked_hours": "01:53:34",
+        "out_of_institution_hours": "00:09:25",
+        "net_hours": "01:53:34"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "13:32:44",
+        "exit_time": "21:48:04",
+        "total_worked_hours": "08:15:20",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:15:20"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "13:54:57",
+        "exit_time": "22:06:51",
+        "total_worked_hours": "08:11:54",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:11:54"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "13:31:13",
+        "exit_time": "21:38:37",
+        "total_worked_hours": "08:07:24",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:07:24"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "12:44:24",
+        "exit_time": "21:21:59",
+        "total_worked_hours": "08:18:45",
+        "out_of_institution_hours": "00:18:50",
+        "net_hours": "08:18:45"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "14:15:46",
+        "exit_time": "21:24:47",
+        "total_worked_hours": "07:09:01",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "07:09:01"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "12:35:25",
+        "exit_time": "18:23:15",
+        "total_worked_hours": "05:47:50",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "05:47:50"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:06:45",
+        "exit_time": "21:40:35",
+        "total_worked_hours": "08:22:51",
+        "out_of_institution_hours": "00:10:59",
+        "net_hours": "08:22:51"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "13:35:50",
+        "exit_time": "21:36:11",
+        "total_worked_hours": "08:00:21",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:00:21"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "13:39:38",
+        "exit_time": "22:02:50",
+        "total_worked_hours": "08:18:11",
+        "out_of_institution_hours": "00:05:01",
+        "net_hours": "08:18:11"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "13:51:19",
+        "exit_time": "21:18:20",
+        "total_worked_hours": "07:27:01",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "07:27:01"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "14:31:52",
+        "exit_time": "21:31:01",
+        "total_worked_hours": "06:59:09",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "06:59:09"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "12:38:38",
+        "exit_time": "18:19:20",
+        "total_worked_hours": "05:40:42",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "05:40:42"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "13:36:57",
+        "exit_time": "21:48:34",
+        "total_worked_hours": "08:11:37",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:11:37"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "13:02:06",
+        "exit_time": "21:36:48",
+        "total_worked_hours": "08:07:20",
+        "out_of_institution_hours": "00:27:22",
+        "net_hours": "08:07:20"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "13:46:23",
+        "exit_time": "22:17:07",
+        "total_worked_hours": "08:30:44",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:30:44"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "14:12:11",
+        "exit_time": "22:10:15",
+        "total_worked_hours": "07:48:45",
+        "out_of_institution_hours": "00:09:19",
+        "net_hours": "07:48:45"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "13:54:14",
+        "exit_time": "22:10:40",
+        "total_worked_hours": "08:11:11",
+        "out_of_institution_hours": "00:05:15",
+        "net_hours": "08:11:11"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "12:51:14",
+        "exit_time": "18:31:12",
+        "total_worked_hours": "05:27:24",
+        "out_of_institution_hours": "00:12:34",
+        "net_hours": "05:27:24"
+    },
+    {
+        "user_id": "1000727617",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "12:55:52",
+        "exit_time": "21:56:39",
+        "total_worked_hours": "08:49:46",
+        "out_of_institution_hours": "00:11:01",
+        "net_hours": "08:49:46"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "07:58:48",
+        "exit_time": "18:02:00",
+        "total_worked_hours": "09:00:55",
+        "out_of_institution_hours": "01:02:17",
+        "net_hours": "09:00:55"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "09:52:03",
+        "exit_time": "19:01:17",
+        "total_worked_hours": "09:09:14",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:09:14"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "12:07:56",
+        "exit_time": "17:07:36",
+        "total_worked_hours": "04:59:40",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:59:40"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:54:21",
+        "exit_time": "17:02:55",
+        "total_worked_hours": "09:08:34",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:08:34"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:53:57",
+        "exit_time": "17:08:03",
+        "total_worked_hours": "09:14:06",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:14:06"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:42:45",
+        "exit_time": "12:05:22",
+        "total_worked_hours": "03:14:12",
+        "out_of_institution_hours": "00:08:25",
+        "net_hours": "03:14:12"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "12:59:16",
+        "exit_time": "17:42:52",
+        "total_worked_hours": "04:15:07",
+        "out_of_institution_hours": "00:28:29",
+        "net_hours": "04:15:07"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:55:41",
+        "exit_time": "17:04:22",
+        "total_worked_hours": "08:31:01",
+        "out_of_institution_hours": "00:37:40",
+        "net_hours": "08:31:01"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "12:14:09",
+        "exit_time": "17:03:07",
+        "total_worked_hours": "04:48:58",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:48:58"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:47:34",
+        "exit_time": "12:04:05",
+        "total_worked_hours": "03:09:10",
+        "out_of_institution_hours": "00:07:21",
+        "net_hours": "03:09:10"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "12:42:46",
+        "exit_time": "18:02:13",
+        "total_worked_hours": "05:10:32",
+        "out_of_institution_hours": "00:08:55",
+        "net_hours": "05:10:32"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "09:53:13",
+        "exit_time": "19:01:44",
+        "total_worked_hours": "09:08:31",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:08:31"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "09:43:27",
+        "exit_time": "12:57:22",
+        "total_worked_hours": "03:13:55",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:13:55"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "08:05:29",
+        "exit_time": "17:39:36",
+        "total_worked_hours": "09:34:07",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:34:07"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "08:56:26",
+        "exit_time": "12:14:03",
+        "total_worked_hours": "03:17:37",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:17:37"
+    },
+    {
+        "user_id": "1000773690",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:01:19",
+        "exit_time": "14:00:56",
+        "total_worked_hours": "05:02:21",
+        "out_of_institution_hours": "00:57:16",
+        "net_hours": "05:02:21"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "08:22:00",
+        "exit_time": "22:23:20",
+        "total_worked_hours": "09:00:56",
+        "out_of_institution_hours": "05:00:24",
+        "net_hours": "09:00:56"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "09:15:24",
+        "exit_time": "21:49:51",
+        "total_worked_hours": "09:33:45",
+        "out_of_institution_hours": "03:00:42",
+        "net_hours": "09:33:45"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:16:59",
+        "exit_time": "22:08:06",
+        "total_worked_hours": "08:00:00",
+        "out_of_institution_hours": "00:52:47",
+        "net_hours": "08:00:00"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:14:22",
+        "exit_time": "21:29:52",
+        "total_worked_hours": "10:16:04",
+        "out_of_institution_hours": "01:59:26",
+        "net_hours": "10:16:04"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:04:08",
+        "exit_time": "22:25:23",
+        "total_worked_hours": "10:04:07",
+        "out_of_institution_hours": "04:17:08",
+        "net_hours": "10:04:07"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:58:41",
+        "exit_time": "16:37:41",
+        "total_worked_hours": "05:22:36",
+        "out_of_institution_hours": "02:16:24",
+        "net_hours": "05:22:36"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:00:59",
+        "exit_time": "22:25:47",
+        "total_worked_hours": "08:00:00",
+        "out_of_institution_hours": "01:46:52",
+        "net_hours": "08:00:00"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:15:32",
+        "exit_time": "22:36:47",
+        "total_worked_hours": "08:00:00",
+        "out_of_institution_hours": "01:23:07",
+        "net_hours": "08:00:00"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:09:10",
+        "exit_time": "18:15:02",
+        "total_worked_hours": "08:27:29",
+        "out_of_institution_hours": "01:38:23",
+        "net_hours": "08:27:29"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "00:26:27",
+        "exit_time": "20:44:34",
+        "total_worked_hours": "08:00:00",
+        "out_of_institution_hours": "01:24:38",
+        "net_hours": "08:00:00"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:17:42",
+        "exit_time": "22:31:53",
+        "total_worked_hours": "08:48:18",
+        "out_of_institution_hours": "03:25:53",
+        "net_hours": "08:48:18"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "10:22:18",
+        "exit_time": "15:20:45",
+        "total_worked_hours": "04:10:48",
+        "out_of_institution_hours": "00:47:39",
+        "net_hours": "04:10:48"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "08:06:37",
+        "exit_time": "18:07:42",
+        "total_worked_hours": "08:35:59",
+        "out_of_institution_hours": "01:25:06",
+        "net_hours": "08:35:59"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "08:01:50",
+        "exit_time": "17:10:24",
+        "total_worked_hours": "07:43:51",
+        "out_of_institution_hours": "01:24:43",
+        "net_hours": "07:43:51"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "08:30:15",
+        "exit_time": "19:22:22",
+        "total_worked_hours": "08:41:03",
+        "out_of_institution_hours": "02:11:04",
+        "net_hours": "08:41:03"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "08:54:20",
+        "exit_time": "22:21:57",
+        "total_worked_hours": "10:18:29",
+        "out_of_institution_hours": "03:09:08",
+        "net_hours": "10:18:29"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "11:57:51",
+        "exit_time": "21:28:40",
+        "total_worked_hours": "07:29:27",
+        "out_of_institution_hours": "02:01:22",
+        "net_hours": "07:29:27"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:17:47",
+        "exit_time": "20:39:18",
+        "total_worked_hours": "10:58:04",
+        "out_of_institution_hours": "01:23:27",
+        "net_hours": "10:58:04"
+    },
+    {
+        "user_id": "1001173690",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "08:40:23",
+        "exit_time": "12:34:25",
+        "total_worked_hours": "03:47:30",
+        "out_of_institution_hours": "00:06:32",
+        "net_hours": "03:47:30"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "08:55:16",
+        "exit_time": "15:43:02",
+        "total_worked_hours": "06:18:00",
+        "out_of_institution_hours": "00:29:46",
+        "net_hours": "06:18:00"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "08:45:23",
+        "exit_time": "19:11:30",
+        "total_worked_hours": "09:51:14",
+        "out_of_institution_hours": "00:34:53",
+        "net_hours": "09:51:14"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:46:06",
+        "exit_time": "19:50:02",
+        "total_worked_hours": "10:45:50",
+        "out_of_institution_hours": "00:18:06",
+        "net_hours": "10:45:50"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "07:23:44",
+        "exit_time": "18:31:01",
+        "total_worked_hours": "10:35:07",
+        "out_of_institution_hours": "00:32:10",
+        "net_hours": "10:35:07"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "08:39:30",
+        "exit_time": "18:59:18",
+        "total_worked_hours": "09:48:51",
+        "out_of_institution_hours": "00:30:57",
+        "net_hours": "09:48:51"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:15:47",
+        "exit_time": "13:32:55",
+        "total_worked_hours": "05:25:49",
+        "out_of_institution_hours": "00:51:19",
+        "net_hours": "05:25:49"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:03:39",
+        "exit_time": "19:22:46",
+        "total_worked_hours": "09:48:16",
+        "out_of_institution_hours": "00:30:51",
+        "net_hours": "09:48:16"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:45:49",
+        "exit_time": "19:21:29",
+        "total_worked_hours": "09:31:14",
+        "out_of_institution_hours": "01:04:26",
+        "net_hours": "09:31:14"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:50:36",
+        "exit_time": "19:47:30",
+        "total_worked_hours": "10:02:58",
+        "out_of_institution_hours": "00:53:56",
+        "net_hours": "10:02:58"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:57:52",
+        "exit_time": "19:33:36",
+        "total_worked_hours": "09:31:47",
+        "out_of_institution_hours": "01:03:57",
+        "net_hours": "09:31:47"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:01:14",
+        "exit_time": "18:53:24",
+        "total_worked_hours": "08:51:13",
+        "out_of_institution_hours": "01:00:57",
+        "net_hours": "08:51:13"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "09:00:29",
+        "exit_time": "18:32:30",
+        "total_worked_hours": "09:25:47",
+        "out_of_institution_hours": "00:06:14",
+        "net_hours": "09:25:47"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "08:55:19",
+        "exit_time": "18:43:08",
+        "total_worked_hours": "09:47:49",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:47:49"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "08:56:24",
+        "exit_time": "19:30:02",
+        "total_worked_hours": "09:29:26",
+        "out_of_institution_hours": "01:04:12",
+        "net_hours": "09:29:26"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "08:56:19",
+        "exit_time": "18:15:16",
+        "total_worked_hours": "08:52:51",
+        "out_of_institution_hours": "00:26:06",
+        "net_hours": "08:52:51"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "09:04:27",
+        "exit_time": "17:12:21",
+        "total_worked_hours": "07:38:21",
+        "out_of_institution_hours": "00:29:33",
+        "net_hours": "07:38:21"
+    },
+    {
+        "user_id": "1018432702",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:53:30",
+        "exit_time": "16:16:46",
+        "total_worked_hours": "06:45:36",
+        "out_of_institution_hours": "00:37:40",
+        "net_hours": "06:45:36"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "07:58:49",
+        "exit_time": "18:02:03",
+        "total_worked_hours": "09:14:03",
+        "out_of_institution_hours": "00:49:11",
+        "net_hours": "09:14:03"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "07:49:35",
+        "exit_time": "17:07:50",
+        "total_worked_hours": "08:43:17",
+        "out_of_institution_hours": "00:34:58",
+        "net_hours": "08:43:17"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:00:04",
+        "exit_time": "19:00:36",
+        "total_worked_hours": "11:00:32",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "11:00:32"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:42:12",
+        "exit_time": "18:59:59",
+        "total_worked_hours": "08:48:31",
+        "out_of_institution_hours": "00:29:16",
+        "net_hours": "08:48:31"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:57:26",
+        "exit_time": "17:11:03",
+        "total_worked_hours": "09:06:34",
+        "out_of_institution_hours": "00:07:03",
+        "net_hours": "09:06:34"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "08:57:49",
+        "exit_time": "12:03:45",
+        "total_worked_hours": "03:05:56",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:05:56"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "13:33:13",
+        "exit_time": "17:39:34",
+        "total_worked_hours": "03:47:36",
+        "out_of_institution_hours": "00:18:45",
+        "net_hours": "03:47:36"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:23:11",
+        "exit_time": "19:03:11",
+        "total_worked_hours": "08:50:36",
+        "out_of_institution_hours": "00:49:24",
+        "net_hours": "08:50:36"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:35:47",
+        "exit_time": "12:05:34",
+        "total_worked_hours": "03:29:47",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "03:29:47"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "13:25:10",
+        "exit_time": "18:11:21",
+        "total_worked_hours": "04:46:11",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:46:11"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "13:28:45",
+        "exit_time": "19:03:08",
+        "total_worked_hours": "05:20:44",
+        "out_of_institution_hours": "00:13:39",
+        "net_hours": "05:20:44"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "09:49:27",
+        "exit_time": "18:59:42",
+        "total_worked_hours": "09:10:15",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:10:15"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "08:09:07",
+        "exit_time": "17:40:26",
+        "total_worked_hours": "09:31:19",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:31:19"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "08:17:28",
+        "exit_time": "12:26:02",
+        "total_worked_hours": "03:55:10",
+        "out_of_institution_hours": "00:13:24",
+        "net_hours": "03:55:10"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "07:56:46",
+        "exit_time": "18:03:15",
+        "total_worked_hours": "09:17:40",
+        "out_of_institution_hours": "00:48:49",
+        "net_hours": "09:17:40"
+    },
+    {
+        "user_id": "1021664909",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "12:34:43",
+        "exit_time": "14:24:42",
+        "total_worked_hours": "01:22:28",
+        "out_of_institution_hours": "00:27:31",
+        "net_hours": "01:22:28"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "07:50:09",
+        "exit_time": "17:15:55",
+        "total_worked_hours": "07:02:53",
+        "out_of_institution_hours": "02:22:53",
+        "net_hours": "07:02:53"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "07:49:54",
+        "exit_time": "17:48:59",
+        "total_worked_hours": "09:12:01",
+        "out_of_institution_hours": "00:47:04",
+        "net_hours": "09:12:01"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:02:51",
+        "exit_time": "18:12:46",
+        "total_worked_hours": "09:01:21",
+        "out_of_institution_hours": "01:08:34",
+        "net_hours": "09:01:21"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:00:34",
+        "exit_time": "17:19:50",
+        "total_worked_hours": "08:23:55",
+        "out_of_institution_hours": "00:55:21",
+        "net_hours": "08:23:55"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:35:28",
+        "exit_time": "18:02:27",
+        "total_worked_hours": "10:26:59",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "10:26:59"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:57:41",
+        "exit_time": "12:45:03",
+        "total_worked_hours": "05:27:11",
+        "out_of_institution_hours": "00:20:11",
+        "net_hours": "05:27:11"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "07:56:17",
+        "exit_time": "18:08:30",
+        "total_worked_hours": "09:24:03",
+        "out_of_institution_hours": "00:48:10",
+        "net_hours": "09:24:03"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "07:46:41",
+        "exit_time": "18:05:45",
+        "total_worked_hours": "09:09:26",
+        "out_of_institution_hours": "01:09:38",
+        "net_hours": "09:09:26"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:41:58",
+        "exit_time": "18:09:58",
+        "total_worked_hours": "09:24:23",
+        "out_of_institution_hours": "01:03:37",
+        "net_hours": "09:24:23"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:00:04",
+        "exit_time": "18:16:24",
+        "total_worked_hours": "09:16:45",
+        "out_of_institution_hours": "00:59:35",
+        "net_hours": "09:16:45"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:59:08",
+        "exit_time": "18:23:41",
+        "total_worked_hours": "09:03:03",
+        "out_of_institution_hours": "01:21:30",
+        "net_hours": "09:03:03"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "12:18:03",
+        "exit_time": "17:26:50",
+        "total_worked_hours": "04:35:18",
+        "out_of_institution_hours": "00:33:29",
+        "net_hours": "04:35:18"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "07:39:21",
+        "exit_time": "17:42:16",
+        "total_worked_hours": "09:16:11",
+        "out_of_institution_hours": "00:46:44",
+        "net_hours": "09:16:11"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "07:37:51",
+        "exit_time": "19:31:36",
+        "total_worked_hours": "10:03:02",
+        "out_of_institution_hours": "01:50:43",
+        "net_hours": "10:03:02"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "07:53:27",
+        "exit_time": "17:17:20",
+        "total_worked_hours": "08:40:48",
+        "out_of_institution_hours": "00:43:05",
+        "net_hours": "08:40:48"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "13:29:43",
+        "exit_time": "18:31:53",
+        "total_worked_hours": "05:02:10",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "05:02:10"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "06:57:51",
+        "exit_time": "13:49:49",
+        "total_worked_hours": "06:28:36",
+        "out_of_institution_hours": "00:23:22",
+        "net_hours": "06:28:36"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:00:03",
+        "exit_time": "18:23:00",
+        "total_worked_hours": "09:38:12",
+        "out_of_institution_hours": "00:44:45",
+        "net_hours": "09:38:12"
+    },
+    {
+        "user_id": "1026565187",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "07:54:50",
+        "exit_time": "13:25:44",
+        "total_worked_hours": "04:36:58",
+        "out_of_institution_hours": "00:53:56",
+        "net_hours": "04:36:58"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "09:10:36",
+        "exit_time": "17:53:53",
+        "total_worked_hours": "08:43:17",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:43:17"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "08:50:33",
+        "exit_time": "17:59:49",
+        "total_worked_hours": "09:09:16",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:09:16"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:01:18",
+        "exit_time": "17:52:57",
+        "total_worked_hours": "09:51:39",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:51:39"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:34:43",
+        "exit_time": "18:12:47",
+        "total_worked_hours": "08:19:15",
+        "out_of_institution_hours": "00:18:49",
+        "net_hours": "08:19:15"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:29:30",
+        "exit_time": "18:04:18",
+        "total_worked_hours": "08:34:48",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:34:48"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:37:13",
+        "exit_time": "13:04:39",
+        "total_worked_hours": "06:27:26",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "06:27:26"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:53:35",
+        "exit_time": "18:12:41",
+        "total_worked_hours": "09:08:07",
+        "out_of_institution_hours": "00:10:59",
+        "net_hours": "09:08:07"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:50:21",
+        "exit_time": "18:03:20",
+        "total_worked_hours": "08:12:59",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:12:59"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:50:04",
+        "exit_time": "18:04:50",
+        "total_worked_hours": "09:14:46",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:14:46"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:37:49",
+        "exit_time": "18:09:13",
+        "total_worked_hours": "09:05:59",
+        "out_of_institution_hours": "00:25:25",
+        "net_hours": "09:05:59"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:42:05",
+        "exit_time": "18:01:07",
+        "total_worked_hours": "08:00:48",
+        "out_of_institution_hours": "00:18:14",
+        "net_hours": "08:00:48"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "06:32:49",
+        "exit_time": "13:17:58",
+        "total_worked_hours": "06:45:09",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "06:45:09"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "08:39:43",
+        "exit_time": "18:05:40",
+        "total_worked_hours": "09:25:57",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:25:57"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "08:12:27",
+        "exit_time": "18:00:23",
+        "total_worked_hours": "09:20:35",
+        "out_of_institution_hours": "00:27:21",
+        "net_hours": "09:20:35"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "06:39:30",
+        "exit_time": "16:10:43",
+        "total_worked_hours": "09:31:13",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:31:13"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "09:44:38",
+        "exit_time": "18:01:04",
+        "total_worked_hours": "08:16:26",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:16:26"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "09:53:10",
+        "exit_time": "18:19:58",
+        "total_worked_hours": "08:03:55",
+        "out_of_institution_hours": "00:22:53",
+        "net_hours": "08:03:55"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "06:39:04",
+        "exit_time": "13:33:27",
+        "total_worked_hours": "06:41:47",
+        "out_of_institution_hours": "00:12:36",
+        "net_hours": "06:41:47"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:45:05",
+        "exit_time": "17:58:04",
+        "total_worked_hours": "09:12:59",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:12:59"
+    },
+    {
+        "user_id": "1077483654",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "08:56:48",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "09:03:34",
+        "exit_time": "18:15:27",
+        "total_worked_hours": "08:10:30",
+        "out_of_institution_hours": "01:01:23",
+        "net_hours": "08:10:30"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "09:03:32",
+        "exit_time": "19:26:59",
+        "total_worked_hours": "09:44:44",
+        "out_of_institution_hours": "00:38:43",
+        "net_hours": "09:44:44"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "09:01:30",
+        "exit_time": "18:44:06",
+        "total_worked_hours": "08:40:50",
+        "out_of_institution_hours": "01:01:46",
+        "net_hours": "08:40:50"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:59:36",
+        "exit_time": "18:31:07",
+        "total_worked_hours": "08:59:23",
+        "out_of_institution_hours": "00:32:08",
+        "net_hours": "08:59:23"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "09:11:14",
+        "exit_time": "18:59:21",
+        "total_worked_hours": "07:54:59",
+        "out_of_institution_hours": "01:53:08",
+        "net_hours": "07:54:59"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:10:44",
+        "exit_time": "13:32:56",
+        "total_worked_hours": "05:42:06",
+        "out_of_institution_hours": "00:40:06",
+        "net_hours": "05:42:06"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:03:49",
+        "exit_time": "19:22:47",
+        "total_worked_hours": "10:18:58",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "10:18:58"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:57:38",
+        "exit_time": "19:21:36",
+        "total_worked_hours": "09:58:18",
+        "out_of_institution_hours": "00:25:40",
+        "net_hours": "09:58:18"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "09:01:44",
+        "exit_time": "19:47:46",
+        "total_worked_hours": "08:58:15",
+        "out_of_institution_hours": "01:47:47",
+        "net_hours": "08:58:15"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:59:12",
+        "exit_time": "19:33:48",
+        "total_worked_hours": "09:22:00",
+        "out_of_institution_hours": "01:12:36",
+        "net_hours": "09:22:00"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "09:01:32",
+        "exit_time": "19:03:05",
+        "total_worked_hours": "08:44:26",
+        "out_of_institution_hours": "01:17:07",
+        "net_hours": "08:44:26"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "09:01:24",
+        "exit_time": "18:32:32",
+        "total_worked_hours": "09:14:49",
+        "out_of_institution_hours": "00:16:19",
+        "net_hours": "09:14:49"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "08:41:01",
+        "exit_time": "18:43:03",
+        "total_worked_hours": "09:46:10",
+        "out_of_institution_hours": "00:15:52",
+        "net_hours": "09:46:10"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "08:51:15",
+        "exit_time": "19:55:26",
+        "total_worked_hours": "10:27:29",
+        "out_of_institution_hours": "00:36:42",
+        "net_hours": "10:27:29"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "09:03:17",
+        "exit_time": "18:13:44",
+        "total_worked_hours": "08:34:15",
+        "out_of_institution_hours": "00:36:12",
+        "net_hours": "08:34:15"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "09:01:15",
+        "exit_time": "19:07:06",
+        "total_worked_hours": "08:18:48",
+        "out_of_institution_hours": "01:47:03",
+        "net_hours": "08:18:48"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "07:14:16",
+        "exit_time": "12:25:50",
+        "total_worked_hours": "04:57:23",
+        "out_of_institution_hours": "00:14:11",
+        "net_hours": "04:57:23"
+    },
+    {
+        "user_id": "1088340589",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "09:01:28",
+        "exit_time": "13:10:10",
+        "total_worked_hours": "02:09:58",
+        "out_of_institution_hours": "01:58:44",
+        "net_hours": "02:09:58"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "07:50:55",
+        "exit_time": "17:11:20",
+        "total_worked_hours": "09:15:10",
+        "out_of_institution_hours": "00:05:15",
+        "net_hours": "09:15:10"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "08:16:30",
+        "exit_time": "17:16:21",
+        "total_worked_hours": "08:59:51",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:59:51"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "07:45:36",
+        "exit_time": "16:59:43",
+        "total_worked_hours": "09:14:07",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:14:07"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:54:53",
+        "exit_time": "17:19:45",
+        "total_worked_hours": "07:29:53",
+        "out_of_institution_hours": "00:54:59",
+        "net_hours": "07:29:53"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:49:30",
+        "exit_time": "17:57:20",
+        "total_worked_hours": "10:07:50",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "10:07:50"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "06:48:32",
+        "exit_time": "11:45:35",
+        "total_worked_hours": "04:57:03",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:57:03"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:13:22",
+        "exit_time": "18:11:58",
+        "total_worked_hours": "09:58:36",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:58:36"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "09:47:47",
+        "exit_time": "18:04:21",
+        "total_worked_hours": "07:36:45",
+        "out_of_institution_hours": "00:39:49",
+        "net_hours": "07:36:45"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "07:58:28",
+        "exit_time": "18:04:58",
+        "total_worked_hours": "09:21:50",
+        "out_of_institution_hours": "00:44:40",
+        "net_hours": "09:21:50"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "07:59:58",
+        "exit_time": "17:59:37",
+        "total_worked_hours": "09:05:16",
+        "out_of_institution_hours": "00:54:23",
+        "net_hours": "09:05:16"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "07:40:25",
+        "exit_time": "17:09:56",
+        "total_worked_hours": "08:55:34",
+        "out_of_institution_hours": "00:33:57",
+        "net_hours": "08:55:34"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "07:46:11",
+        "exit_time": "17:08:00",
+        "total_worked_hours": "09:21:49",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:21:49"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "07:51:14",
+        "exit_time": "16:56:30",
+        "total_worked_hours": "08:30:26",
+        "out_of_institution_hours": "00:34:50",
+        "net_hours": "08:30:26"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "07:44:29",
+        "exit_time": "17:07:13",
+        "total_worked_hours": "08:51:33",
+        "out_of_institution_hours": "00:31:11",
+        "net_hours": "08:51:33"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "07:42:46",
+        "exit_time": "17:12:10",
+        "total_worked_hours": "08:29:53",
+        "out_of_institution_hours": "00:59:31",
+        "net_hours": "08:29:53"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "08:53:07",
+        "exit_time": "17:10:57",
+        "total_worked_hours": "07:33:47",
+        "out_of_institution_hours": "00:44:03",
+        "net_hours": "07:33:47"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "06:37:28",
+        "exit_time": "11:55:53",
+        "total_worked_hours": "05:18:25",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "05:18:25"
+    },
+    {
+        "user_id": "52074596",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "11:50:23",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "09:41:30",
+        "exit_time": "17:45:04",
+        "total_worked_hours": "08:03:34",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:03:34"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "09:09:36",
+        "exit_time": "18:17:49",
+        "total_worked_hours": "08:05:43",
+        "out_of_institution_hours": "01:02:30",
+        "net_hours": "08:05:43"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "08:59:34",
+        "exit_time": "17:56:41",
+        "total_worked_hours": "07:53:16",
+        "out_of_institution_hours": "01:03:51",
+        "net_hours": "07:53:16"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "09:13:35",
+        "exit_time": "17:51:31",
+        "total_worked_hours": "07:10:40",
+        "out_of_institution_hours": "01:27:16",
+        "net_hours": "07:10:40"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "07:32:19",
+        "exit_time": "18:08:48",
+        "total_worked_hours": "10:36:29",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "10:36:29"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "09:15:51",
+        "exit_time": "17:48:58",
+        "total_worked_hours": "08:33:07",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:33:07"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:41:43",
+        "exit_time": "17:56:10",
+        "total_worked_hours": "08:53:31",
+        "out_of_institution_hours": "00:20:56",
+        "net_hours": "08:53:31"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:41:43",
+        "exit_time": "17:59:03",
+        "total_worked_hours": "09:03:08",
+        "out_of_institution_hours": "00:14:12",
+        "net_hours": "09:03:08"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "09:04:26",
+        "exit_time": "17:58:48",
+        "total_worked_hours": "05:58:06",
+        "out_of_institution_hours": "02:56:16",
+        "net_hours": "05:58:06"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "08:43:38",
+        "exit_time": "18:09:07",
+        "total_worked_hours": "09:25:29",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "09:25:29"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-13",
+        "arrival_time": "08:16:32",
+        "exit_time": "12:45:47",
+        "total_worked_hours": "04:29:15",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:29:15"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "10:32:19",
+        "exit_time": "18:03:16",
+        "total_worked_hours": "06:54:05",
+        "out_of_institution_hours": "00:36:52",
+        "net_hours": "06:54:05"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "09:10:33",
+        "exit_time": "17:50:08",
+        "total_worked_hours": "08:39:35",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:39:35"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "09:15:24",
+        "exit_time": "17:59:19",
+        "total_worked_hours": "08:02:08",
+        "out_of_institution_hours": "00:41:47",
+        "net_hours": "08:02:08"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "09:05:25",
+        "exit_time": "17:58:08",
+        "total_worked_hours": "08:22:18",
+        "out_of_institution_hours": "00:30:25",
+        "net_hours": "08:22:18"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "09:11:23",
+        "exit_time": "17:54:30",
+        "total_worked_hours": "08:43:07",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:43:07"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "10:03:19",
+        "exit_time": "12:41:36",
+        "total_worked_hours": "02:38:17",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "02:38:17"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "09:18:53",
+        "exit_time": "18:00:59",
+        "total_worked_hours": "08:42:06",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "08:42:06"
+    },
+    {
+        "user_id": "52788780",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "09:08:36",
+        "exit_time": null,
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "53103610",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "12:52:04",
+        "exit_time": "12:47:06",
+        "total_worked_hours": "00:00:00",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "00:00:00"
+    },
+    {
+        "user_id": "53103610",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "07:28:57",
+        "exit_time": "13:03:01",
+        "total_worked_hours": "05:34:04",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "05:34:04"
+    },
+    {
+        "user_id": "53103610",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:39:27",
+        "exit_time": "19:03:06",
+        "total_worked_hours": "09:56:57",
+        "out_of_institution_hours": "00:26:42",
+        "net_hours": "09:56:57"
+    },
+    {
+        "user_id": "53103610",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "07:45:23",
+        "exit_time": "10:42:33",
+        "total_worked_hours": "02:57:10",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "02:57:10"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-01",
+        "arrival_time": "08:00:33",
+        "exit_time": "17:27:54",
+        "total_worked_hours": "08:26:38",
+        "out_of_institution_hours": "01:00:43",
+        "net_hours": "08:26:38"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-02",
+        "arrival_time": "08:13:29",
+        "exit_time": "17:11:57",
+        "total_worked_hours": "08:18:47",
+        "out_of_institution_hours": "00:39:41",
+        "net_hours": "08:18:47"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-03",
+        "arrival_time": "09:53:41",
+        "exit_time": "19:15:32",
+        "total_worked_hours": "08:41:46",
+        "out_of_institution_hours": "00:40:05",
+        "net_hours": "08:41:46"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-04",
+        "arrival_time": "08:11:42",
+        "exit_time": "17:08:53",
+        "total_worked_hours": "08:20:01",
+        "out_of_institution_hours": "00:37:10",
+        "net_hours": "08:20:01"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-05",
+        "arrival_time": "10:19:48",
+        "exit_time": "17:16:09",
+        "total_worked_hours": "06:40:19",
+        "out_of_institution_hours": "00:16:02",
+        "net_hours": "06:40:19"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-06",
+        "arrival_time": "07:16:45",
+        "exit_time": "12:14:30",
+        "total_worked_hours": "04:48:22",
+        "out_of_institution_hours": "00:09:23",
+        "net_hours": "04:48:22"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-08",
+        "arrival_time": "08:16:09",
+        "exit_time": "18:29:32",
+        "total_worked_hours": "09:49:53",
+        "out_of_institution_hours": "00:23:30",
+        "net_hours": "09:49:53"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-09",
+        "arrival_time": "08:53:22",
+        "exit_time": "19:25:22",
+        "total_worked_hours": "10:01:17",
+        "out_of_institution_hours": "00:30:43",
+        "net_hours": "10:01:17"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-10",
+        "arrival_time": "08:15:31",
+        "exit_time": "19:02:15",
+        "total_worked_hours": "10:06:32",
+        "out_of_institution_hours": "00:40:12",
+        "net_hours": "10:06:32"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-11",
+        "arrival_time": "08:17:23",
+        "exit_time": "18:38:42",
+        "total_worked_hours": "09:18:30",
+        "out_of_institution_hours": "01:02:49",
+        "net_hours": "09:18:30"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-12",
+        "arrival_time": "10:03:14",
+        "exit_time": "19:03:11",
+        "total_worked_hours": "08:13:58",
+        "out_of_institution_hours": "00:45:59",
+        "net_hours": "08:13:58"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-15",
+        "arrival_time": "09:00:19",
+        "exit_time": "19:03:46",
+        "total_worked_hours": "09:05:15",
+        "out_of_institution_hours": "00:58:12",
+        "net_hours": "09:05:15"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-16",
+        "arrival_time": "08:11:31",
+        "exit_time": "17:32:47",
+        "total_worked_hours": "09:10:02",
+        "out_of_institution_hours": "00:11:14",
+        "net_hours": "09:10:02"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-17",
+        "arrival_time": "10:05:31",
+        "exit_time": "19:31:38",
+        "total_worked_hours": "09:04:01",
+        "out_of_institution_hours": "00:22:06",
+        "net_hours": "09:04:01"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-18",
+        "arrival_time": "08:25:27",
+        "exit_time": "19:02:18",
+        "total_worked_hours": "09:49:21",
+        "out_of_institution_hours": "00:47:30",
+        "net_hours": "09:49:21"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-19",
+        "arrival_time": "10:07:11",
+        "exit_time": "19:33:11",
+        "total_worked_hours": "09:16:12",
+        "out_of_institution_hours": "00:09:48",
+        "net_hours": "09:16:12"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-20",
+        "arrival_time": "07:14:09",
+        "exit_time": "12:02:55",
+        "total_worked_hours": "04:48:46",
+        "out_of_institution_hours": "00:00:00",
+        "net_hours": "04:48:46"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-22",
+        "arrival_time": "08:17:08",
+        "exit_time": "18:31:47",
+        "total_worked_hours": "09:47:49",
+        "out_of_institution_hours": "00:26:50",
+        "net_hours": "09:47:49"
+    },
+    {
+        "user_id": "7643125",
+        "attendance_date": "2025-09-23",
+        "arrival_time": "08:21:13",
+        "exit_time": "11:38:33",
+        "total_worked_hours": "03:07:49",
+        "out_of_institution_hours": "00:09:31",
+        "net_hours": "03:07:49"
+    }
+]
